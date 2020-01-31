@@ -5,8 +5,7 @@
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
 
 ## i. Introduction
-In this wiki, I explain what I have done in M1ICP1. In this class, we learned about Cloudera which is an open-source platform for big data integration, processing, and analyzing. Also, we learned about Hadoop framework and Hadoop Eco-system components. Hadoop framework is designed to allow for the distributed processing of big data using clusters of computers.     
-I used Cloudera platform to store datasets in HDFS and visualize their contents using Hue. First, I download and install VM and Cloudera on my PC. Then I used the given datasets to learn some Hadoop basic commands. I illustrate my work with some screenshots.
+In this wiki, I explain what I have done in M1ICP1. In this class, we learned about Cloudera which is an open-source platform for integrating and processing big data. Also, we learned about Hadoop framework and Hadoop Eco-system components. Hadoop framework is designed to allow for the distributed processing of big data using clusters of computers. Hadoop Eco-system consists of several tools that help process large datasets. Examples of the Hadoop Eco-system components are like HDFS, MapReduce, Hive, Apache Pig, and Sqoop. In addition, we learned how to use Cloudera and store the given datasets in HDFS. First, I download and install VM and Cloudera on my PC. Then I used the given datasets to learn some Hadoop basic commands. Then, I used Cloudera platform to store the given datasets in HDFS and visualize their contents using Hue. I illustrate my work with some screenshots.
 
 ## ii. Objectives
 M1ICP1 objectives are as follows:
@@ -16,6 +15,7 @@ M1ICP1 objectives are as follows:
 4. To use the Hue interface to visualize datasets.
 
 ## iii. Approaches/Methods:
+First, I install Oracle Virtual Box on my PC. After that, 
 
 ## iv. Workflow
 
