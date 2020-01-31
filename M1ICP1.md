@@ -41,6 +41,13 @@ Then, I used the terminal to create a new directory in Cloudera with my last nam
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/1.png)
 
 
+Next, I use the wordlist.txt file to append it to the Shakespeare.txt file which is already in HDFS. I use the following command:
+
+`hadoop fs -appendToFile /home/cloudera/Desktop/dataset1/wordlist.txt /user/cloudera/mohzary/Shakespeare.txt`
+
+- To show how I add wordlist.txt file to Shakespeare.txt file:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/3.png)
+
 ## iv. Workflow
 
 ## v. Datasets
