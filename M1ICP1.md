@@ -48,13 +48,38 @@ Next, I use the wordlist.txt file to append it to the Shakespeare.txt file which
 - To show how I add wordlist.txt file to Shakespeare.txt file:
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/3.png)
 
-## iv. Workflow
 
-## v. Datasets
 
-## vi. Evaluation & Discussion
+I used Hue to visualize files:
 
-## vii. Conclusion
+- Hue userinterface showing our dataset file:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/4.png) 
+
+As requested in the ICP1, I show the first and last 5 lines of the merged dataset using the following HDFS commands:
+
+- To show the first 5 lines
+`hdfs dfs -cat /user/cloudera/mohzary/Shakespeare.txt | head -n 5`
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/7.png)
+
+- To show the last 5 lines
+`hdfs dfs -cat /user/cloudera/mohzary/Shakespeare.txt | tail -n 5`
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/8.png)
+
+Finally, I create a new empty text file, I load it into HDFS and append all three datasets.
+
+- To show the new file in HDFS:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/9.png)
+
+- To show how I append other files into the new file:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/10.png)
+
+## iv. Datasets
+
+## v. Conclusion
+
+
 
 
 
