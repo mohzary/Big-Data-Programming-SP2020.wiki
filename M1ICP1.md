@@ -78,7 +78,7 @@ Finally, I create a new empty text file, I load it into HDFS and append all thre
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/10.png)
 
 ## iv. Datasets
-Two datasets are provided within the lesson plan. The first file is called Shakespeare.txt, it contains the complete works of William Shakespeare. The second dataset is wordlist.txt, it contains the Moby Word II by Grady Ward. 
+Two datasets are provided within the lesson plan. The first file is called Shakespeare.txt, it contains the complete works of William Shakespeare. The second dataset is wordlist.txt, it contains the Moby Word II text by Grady Ward. 
 
 ## v. Conclusion
 In this class, I learned how to deal with the Cloudera platform and Hadoop Data File System (HDFS). Also, I learned some Hadoop commands to load dataset in HDFS and append another dataset to it. I learned how to use Hue to access datasets file in HDFS and visualize their contents.  
