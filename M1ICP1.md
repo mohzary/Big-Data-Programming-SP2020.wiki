@@ -4,14 +4,28 @@
 | :------: | :------: | :------: | :------: |
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
 
-## Introduction
-In this wiki, I explain what I have done in M1ICP1. In this class, I used Cloudera platform to store datasets in HDFS and visualize their contents using Hue. First, I download and install VM and Cloudera on my PC. Then I used the given datasets to learn some basic commands such as Hadoop fs -put. I illustrate my work with some screenshots.
+## i. Introduction
+In this wiki, I explain what I have done in M1ICP1. In this class, I used Cloudera platform to store datasets in HDFS and visualize their contents using Hue. First, I download and install VM and Cloudera on my PC. Then I used the given datasets to learn some Hadoop basic commands. I illustrate my work with some screenshots.
 
-## Objectives
+## ii. Objectives
 M1ICP1 objectives are as follows:
 1. To install Cloudera and Virtual machine.
 2. To load the dataset in Hadoop HDFS.
 3. To learn basic Linux and Hadoop commands.
 4. To use the Hue interface to visualize datasets.
 
-## Approaches/Methods:
+## iii. Approaches/Methods:
+
+## iv. Workflow
+
+## v. Datasets
+
+## vi. Evaluation & Discussion
+
+## vii. Conclusion
+
+
+
+
+
+ 
