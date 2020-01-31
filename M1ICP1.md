@@ -15,7 +15,14 @@ M1ICP1 objectives are as follows:
 4. To use the Hue interface to visualize datasets.
 
 ## iii. Approaches/Methods:
-First, I install Oracle Virtual Box on my PC. After that, 
+First, I install Oracle Virtual Box on my PC. After that, I install Cloudera Platform and run it using Oracle Virtual Box.
+
+- Oracle Virtual Box:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/ovb.png)
+
+- Cloudera Platform running on my PC:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/Cloudera.png)
+
 
 ## iv. Workflow
 
