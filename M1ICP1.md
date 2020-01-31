@@ -30,15 +30,15 @@ Next, I download the given datasets Shakespeare.txt and wordlist.txt files.
 
 Then, I used the terminal to create a new directory in Cloudera with my last name and load Shakespeare.txt file in HDFS. I use the following commands:
 
-` 
-  hadoop fs -ls /user/cloudera
+`hadoop fs -ls /user/cloudera`
   
-  hadoop fs -mkdir /user/cloudera/mohzary
+`hadoop fs -mkdir /user/cloudera/mohzary`
 
-  hadoop fs -put /home/cloudera/Desktop/dataset1/Shakespeare.txt
+`hadoop fs -put /home/cloudera/Desktop/dataset1/Shakespeare.txt`
 
-`
+
 - Loading dataset in HDFS:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/1.png)
 
 
 ## iv. Workflow
