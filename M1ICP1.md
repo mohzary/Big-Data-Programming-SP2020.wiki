@@ -58,11 +58,13 @@ I used Hue to visualize files:
 As requested in the ICP1, I show the first and last 5 lines of the merged dataset using the following HDFS commands:
 
 - To show the first 5 lines
+
 `hdfs dfs -cat /user/cloudera/mohzary/Shakespeare.txt | head -n 5`
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/7.png)
 
 - To show the last 5 lines
+
 `hdfs dfs -cat /user/cloudera/mohzary/Shakespeare.txt | tail -n 5`
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/8.png)
