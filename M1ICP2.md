@@ -23,59 +23,27 @@ M1ICP2 objectives are as follows:
 ## iii. Approaches/Methods:
 First, I used the Eclipse IDE to create class files and export the jar file by following the instructions was provided within the source code file.
 
-Next, I download the given datasets Shakespeare.txt and wordlist.txt files.
+The ICP use case aims to use Hadoop MapReduce to show the count of word frequency. So, I download the given datasets sample.txt file and store it in the HDFS. I used the following commands in the terminal to do that:
 
-- Datasets files in the dataset folder:
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/datasets.png)
+-To create a new directory in the HDFS:
 
-Then, I used the terminal to create a new directory in Cloudera with my last name and load Shakespeare.txt file in HDFS. I use the following commands:
+`hadoop fs -mkdir /user/cloudera/input`
 
-`hadoop fs -ls /user/cloudera`
-  
-`hadoop fs -mkdir /user/cloudera/mohzary`
+-To load the text file into HDFS:
 
-`hadoop fs -put /home/cloudera/Desktop/dataset1/Shakespeare.txt`
+`hadoop fs -put /home/cloudera/Desktop/dataset1/sample.txt input/`
 
+Now, I used the WordCount jar file to run the MapReduce job on the data file stored in the HDFS. I used the following command:
 
-- Loading dataset in HDFS:
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/1.png)
+- To run the MapReduce job:
 
+ `hadoop jar /home/cloudera/WordCount.jar org.myorg.WordCount /user/cloudera/input/sample.txt /user/cloudera/output`
 
-Next, I use the wordlist.txt file to append it to the Shakespeare.txt file which is already in HDFS. I use the following command:
+-To list the files in the output directory:
 
-`hadoop fs -appendToFile /home/cloudera/Desktop/dataset1/wordlist.txt /user/cloudera/mohzary/Shakespeare.txt`
-
-- To show how I add wordlist.txt file to Shakespeare.txt file:
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/3.png)
+`hadoop fs -ls /user/cloudera/output`
 
 
-
-I used Hue to visualize files:
-
-- Hue userinterface showing our dataset file:
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/4.png) 
-
-As requested in the ICP1, I show the first and last 5 lines of the merged dataset using the following HDFS commands:
-
-- To show the first 5 lines
-
-`hdfs dfs -cat /user/cloudera/mohzary/Shakespeare.txt | head -n 5`
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/7.png)
-
-- To show the last 5 lines
-
-`hdfs dfs -cat /user/cloudera/mohzary/Shakespeare.txt | tail -n 5`
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/8.png)
-
-Finally, I create a new empty text file, I load it into HDFS and append all three datasets.
-
-- To show the new file in HDFS:
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/9.png)
-
-- To show how I append other files into the new file:
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/10.png)
 
 ## iv. Datasets
 Two datasets are provided within the lesson plan. The first file is called Shakespeare.txt, it contains the complete works of William Shakespeare. The second dataset is wordlist.txt, it contains the Moby Word II text by Grady Ward. 
