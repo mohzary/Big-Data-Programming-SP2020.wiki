@@ -65,11 +65,10 @@ The second use case in the ICP2 aims to count the frequency of words start with 
     }`
 
 ## iv. Datasets
-Two datasets are provided within the lesson plan. The first file is called Shakespeare.txt, it contains the complete works of William Shakespeare. The second dataset is wordlist.txt, it contains the Moby Word II text by Grady Ward. 
+One dataset is provided within the lesson plan. The file is called sample.txt. As requested in the lesson plan, I used the same dataset to perform both use cases.
 
 ## v. Conclusion
-In this class, I learned how to deal with the Cloudera platform and Hadoop Data File System (HDFS). Also, I learned some Hadoop commands to load dataset in HDFS and append another dataset to it. I learned how to use Hue to access datasets file in HDFS and visualize their contents.  
-
+In this class, I learned how to deal with the Cloudera platform and Hadoop Data File System (HDFS). Also, I learned the Hadoop MapReduce concept by using it to solve the given use cases. 
 
 
 
