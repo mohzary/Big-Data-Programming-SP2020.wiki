@@ -21,13 +21,7 @@ M1ICP2 objectives are as follows:
 4. To use the Hue interface to visualize the output.
 
 ## iii. Approaches/Methods:
-First, I install Oracle Virtual Box on my PC. After that, I install Cloudera Platform and run it using Oracle Virtual Box.
-
-- Oracle Virtual Box:
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/ovb.png)
-
-- Cloudera Platform running on my PC:
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP1/screenshots/Cloudera.png)
+First, I used the Eclipse IDE to create class files and export the jar file by following the instructions was provided within the source code file.
 
 Next, I download the given datasets Shakespeare.txt and wordlist.txt files.
 
