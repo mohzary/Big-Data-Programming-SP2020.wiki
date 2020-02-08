@@ -71,6 +71,10 @@ One dataset is provided within the lesson plan. The file is called sample.txt. A
 In this class, I learned how to deal with the Cloudera platform and Hadoop Data File System (HDFS). Also, I learned the Hadoop MapReduce concept by using it to solve the given use cases. 
 
 
+## References:
+[1]. Hadoop with Cloudera VM (the Word Count Example): https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Hadoop-with-Cloudera-VM-(the-Word-Count-Example)
+
+[2]. HDFS Commands Guide: https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HDFSCommands.html
 
 
 
