@@ -7,7 +7,7 @@ Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/mas
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
 
 ## i. Introduction
-In this wiki, I explain what I have done in M1ICP2. In this class, we learned two of the Hadoop Eco-system components which are Hadoop Distributed File System (HDFS) and Hadoop MapReduce. Hadoop Distributed File System (HDFS). 
+In this wiki, I explain what I have done in M1ICP2. In this class, we learned two of the Hadoop Eco-system components which are Hadoop Distributed File System (HDFS) and Hadoop MapReduce. Hadoop Distributed File System (HDFS) is the data storage system used in Hadoop Eco-system. So, dataset files in HDFS can be accessed by other Hadoop applications such as MapReduce, Hive, and Apache Pig. In HDFS, data is distributed and replicated over multiple data nodes (machines) in the cluster. HDFS uses master/slave architecture and it consists of one NameNode (aka master server) and multiple DataNodes. NameNode is responsible for opening, closing, and renaming files and directories. DataNodes perform other operations like read and write requests from the clients.
 
 
 Hadoop Eco-system consists of several tools that help process large datasets. Examples of the Hadoop Eco-system components are like Hadoop Data File System (HDFS), MapReduce, Hive, Apache Pig, and Sqoop. In addition, we learned how to use Cloudera and store the given datasets in HDFS. First, I download and install VM and Cloudera on my PC. Then I used the given datasets to learn some Hadoop basic commands. Then, I used Cloudera platform to store the given datasets in HDFS and visualize their contents using Hue. I illustrate my work with some screenshots.
