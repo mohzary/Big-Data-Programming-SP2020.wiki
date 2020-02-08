@@ -11,7 +11,7 @@ In this wiki, I explain what I have done in M1ICP2. In this class, we learned tw
 
 Hadoop MapReduce is a framework to process huge amounts of data stored in the HDFS, in parallel, on large clusters of nodes. Hadoop MapReduce framework performs two tasks Map and Reduce. The MapReduce algorithm contains two important tasks, namely Map and Reduce. Map function converts the input dataset into another set of data that is broken down into key/value pairs. Reduce function takes the output from a map to Shuffle and combine them into a smaller set of key/value pairs. Hadoop MapReduce architecture is identical to HDFS architecture. Hadoop MapReduce has single MasterNode and many worker nodes. When a client sends a job to MasterNode, MasterNode divides each job into tasks and assigns tasks to worker nodes.
 
-In the ICP, we used HDFS to store the provided text files. Then, we used Hadoop MapReduce to count the frequency of words in the given text files. I illustrate my work with some screenshots.
+In the ICP, we used HDFS to store the provided text files. Then, we used Hadoop MapReduce to count the frequency of words in the given text files. 
 
 ## ii. Objectives
 M1ICP2 objectives are as follows:
@@ -44,6 +44,25 @@ Now, I used the WordCount jar file to run the MapReduce job on the data file sto
 `hadoop fs -ls /user/cloudera/output`
 
 
+The second use case in the ICP2 aims to count the frequency of words start with letter ‘a’. To do that, I update the word count java file by changing the Map fnction to perform the required task. I used the following code in the Map function:
+` public static class TokenizerMapper
+            extends Mapper<Object, Text, Text, IntWritable> {
+
+        private final static IntWritable one = new IntWritable(1);
+        private Text word = new Text();
+
+        public void map(Object key, Text value, Context context
+        ) throws IOException, InterruptedException {
+            StringTokenizer itr = new StringTokenizer(value.toString());
+            while (itr.hasMoreTokens()) {
+                String token = itr.nextToken();
+                if(token.startsWith("a")){
+                    word.set(token);
+                    context.write(word, one);
+                }
+            }
+        }
+    }`
 
 ## iv. Datasets
 Two datasets are provided within the lesson plan. The first file is called Shakespeare.txt, it contains the complete works of William Shakespeare. The second dataset is wordlist.txt, it contains the Moby Word II text by Grady Ward. 
