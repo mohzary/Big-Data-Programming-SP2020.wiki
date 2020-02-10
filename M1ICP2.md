@@ -27,6 +27,18 @@ First, I used the Intellij IDE to create class files and export the jar file by 
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/1.png)
 
+-Frequency of word in the dataset file:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/2.png)
+
+-Sample of code i used to return the frequency of word that start with letter 'a':
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/3.png)
+
+- Output of the previous code, it shows all words start with letter "a":
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/4.png)
+
 The ICP use case aims to use Hadoop MapReduce to show the count of word frequency. So, I download the given datasets sample.txt file and store it in the HDFS. I used the following commands in the terminal to do that:
 
 -To create a new directory in the HDFS:
