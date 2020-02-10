@@ -21,7 +21,11 @@ M1ICP2 objectives are as follows:
 4. To use the Hue interface to visualize the output.
 
 ## iii. Approaches/Methods:
-First, I used the Eclipse IDE to create class files and export the jar file by following the instructions was provided within the source code file.
+First, I used the Intellij IDE to create class files and export the jar file by following the instructions was provided within the source code file. Also, i run the wordcount code on the dataset to check the output.
+
+-WordCount running on Intellij IDE:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/1.png)
 
 The ICP use case aims to use Hadoop MapReduce to show the count of word frequency. So, I download the given datasets sample.txt file and store it in the HDFS. I used the following commands in the terminal to do that:
 
