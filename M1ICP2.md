@@ -59,6 +59,10 @@ Now, I used the WordCount jar file to run the MapReduce job on the data file sto
 
 `hadoop fs -ls /user/cloudera/output`
 
+- The output of first task in Hue:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/5.png)
+
 
 The second use case in the ICP2 aims to count the frequency of words start with letter ‘a’. To do that, I update the word count java file by changing the Map fnction to perform the required task. I used the following code in the Map function:
 ` public static class TokenizerMapper
@@ -79,6 +83,10 @@ The second use case in the ICP2 aims to count the frequency of words start with 
             }
         }
     }`
+
+-The output of second task:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/6.png)
 
 ## iv. Datasets
 One dataset is provided within the lesson plan. The file is called sample.txt. As requested in the lesson plan, I used the same dataset to perform both use cases.
