@@ -32,6 +32,7 @@ I used the Intellij IDE to implement the matrix multiplication using Hadoop MapR
 -Sample of MatrixMultiply class code that I used in this ICP:
 
 `
+
 public class MatrixMultiply {
 
     public static void main(String[] args) throws Exception {
@@ -62,6 +63,7 @@ public class MatrixMultiply {
         job.waitForCompletion(true);
     }
 }
+
 `
 
 -Sample of code i used to return the frequency of word that start with letter 'a':
