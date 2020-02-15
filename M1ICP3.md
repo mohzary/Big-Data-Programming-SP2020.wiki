@@ -14,7 +14,7 @@ and the result (product matrix) is an m×p (m: number of rows, p: number of colu
 
 To solve this problem, **the Mapper function** will produce (key, values) pairs for each element in A up to the number of columns in B. After that, it will generate (key, values) pairs for each element in B up to the number of rows in A. Finally, it will return a set of (key, values) pairs that each key (m,p) will have a list of values from A and B. 
 
-For each key (m,p),**the Reducer function** will sort values starts with A by m in list A. After that, it will sort all values starts with B by m in list B. Next, it will multiply items A and B for the corresponding m value of each list. Then, it will sum up the multiplication result and return the result.
+For each key (m,p),**the Reducer function** will sort values starts with A by m in list A. After that, it will sort all values starts with B by m in list B. Next, it will multiply items from list A and list B for the corresponding m value. Then, it will sum up the multiplication and return the result.
 
 ## ii. Objectives
 M1ICP2 objectives are as follows:
