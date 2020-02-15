@@ -23,15 +23,44 @@ M1ICP2 objectives are as follows:
 
 
 ## iii. Approaches/Methods:
-First, I used the Intellij IDE to create class files and export the jar file by following the instructions was provided within the source code file. Also, it run the wordcount code on the dataset to check the output.
+I used the Intellij IDE to implement the matrix multiplication using Hadoop MapReduce. I created three sperates classes, MatrixMultiply class, Map class, and Reduce class. Input data files are stored in HDFS.
 
--WordCount running on Intellij IDE:
+-Matrix multiplication running on IntelliJ IDE:
 
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/1.png)
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP3/documentation/IDE.png)
 
--Frequency of word in the dataset file:
+-Sample of MatrixMultiply class code that I used in this ICP:
 
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/2.png)
+`public class MatrixMultiply {
+
+    public static void main(String[] args) throws Exception {
+        if (args.length != 2) {
+            System.err.println("Usage: MatrixMultiply <in_dir> <out_dir>");
+            System.exit(2);
+        }
+        Configuration conf = new Configuration();
+        // M is an m-by-n matrix; N is an n-by-p matrix.
+        conf.set("m", "1000");
+        conf.set("n", "100");
+        conf.set("p", "1000");
+        @SuppressWarnings("deprecation")
+        Job job = new Job(conf, "MatrixMultiply");
+        job.setJarByClass(MatrixMultiply.class);
+        job.setOutputKeyClass(Text.class);
+        job.setOutputValueClass(Text.class);
+
+        job.setMapperClass(Map.class);
+        job.setReducerClass(Reduce.class);
+
+        job.setInputFormatClass(TextInputFormat.class);
+        job.setOutputFormatClass(TextOutputFormat.class);
+
+        FileInputFormat.addInputPath(job, new Path(args[0]));
+        FileOutputFormat.setOutputPath(job, new Path(args[1]));
+
+        job.waitForCompletion(true);
+    }
+}`
 
 -Sample of code i used to return the frequency of word that start with letter 'a':
 
