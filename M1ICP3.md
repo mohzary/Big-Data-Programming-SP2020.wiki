@@ -7,14 +7,14 @@ Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/mas
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
 
 ## i. Introduction
-In this wiki, I explain what I have done in M1ICP3. In this class, we learned how to use the Apache Maven which used to manage a project's build, reporting, and documentation. In the ICP, we used HDFS to store two text files, each file contains a matrix of numbers. Then, we used Hadoop MapReduce to apply matrix multiplication on the two text files and show the output.
+In this wiki, I explain what I have done in M1ICP3. In this class, we learned how to use the Apache Maven, which used to manage a project's build, reporting, and documentation. In the ICP, we used HDFS to store two text files, each file contains a matrix of numbers. Then, we used Hadoop MapReduce to apply matrix multiplication on the two text files and show the output.
 
 **Matrix Multiplication**, to multiply a matrix (A) of size m×n (m: number of rows, n: number of columns) by a matrix (B) of size n×p (n: number of rows, p: number of columns), the (n)s must be the same,
 and the result (product matrix) is an m×p (m: number of rows, p: number of columns) matrix.
 
-To solve this problem, **the mapper function** will produce (key, values) pairs for each element in A up to the number of columns in B. After that, it will generate (key, values) pairs for each element in B up to the number of rows in A. Finally, it will return a set of (key, values) pairs that each key (m,p) will have a list of values from A and B. 
+To solve this problem, **the Mapper function** will produce (key, values) pairs for each element in A up to the number of columns in B. After that, it will generate (key, values) pairs for each element in B up to the number of rows in A. Finally, it will return a set of (key, values) pairs that each key (m,p) will have a list of values from A and B. 
 
-
+For each key (m,p),**the Reducer function** will sort values starts with A by m in list A. After that, it will sort all values starts with B by m in list B. Next, it will multiply items A and B for the corresponding m value of each list. Then, it will sum up the multiplication result and return the result.
 
 ## ii. Objectives
 M1ICP2 objectives are as follows:
@@ -24,7 +24,7 @@ M1ICP2 objectives are as follows:
 4. To use the Hue interface to visualize the output.
 
 ## iii. Approaches/Methods:
-First, I used the Intellij IDE to create class files and export the jar file by following the instructions was provided within the source code file. Also, i run the wordcount code on the dataset to check the output.
+First, I used the Intellij IDE to create class files and export the jar file by following the instructions was provided within the source code file. Also, it run the wordcount code on the dataset to check the output.
 
 -WordCount running on Intellij IDE:
 
