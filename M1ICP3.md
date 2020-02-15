@@ -23,7 +23,7 @@ M1ICP2 objectives are as follows:
 
 
 ## iii. Approaches/Methods:
-I used the Intellij IDE to implement the matrix multiplication using Hadoop MapReduce. I created three sperates classes, MatrixMultiply class, Map class, and Reduce class. Input data files are stored in HDFS.
+I used the Intellij IDE to implement the matrix multiplication using Hadoop MapReduce. I created three separate classes, MatrixMultiply class, Map class, and Reduce class. Input data files are stored in HDFS.
 
 -Matrix multiplication running on IntelliJ IDE:
 
@@ -154,74 +154,44 @@ public class Reduce
 }
 
 ```
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/3.png)
 
-- Output of the previous code, it shows all words start with letter "a":
+- Sample of the input Files:
 
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/4.png)
+-Matrix M:
 
-The ICP use case aims to use Hadoop MapReduce to show the count of word frequency. So, I download the given datasets sample.txt file and store it in the HDFS. I used the following commands in the terminal to do that:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP3/documentation/M-matrix.png)
+  
+-Matrix N:
 
--To create a new directory in the HDFS:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP3/documentation/N-Matrix.png)
 
-`hadoop fs -mkdir /user/cloudera/input`
+- The output after the Hadoop MapReduce successfully performed the matrix multiplication on the previous two matrices:
 
--To load the text file into HDFS:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP3/documentation/output-1.png)
 
-`hadoop fs -put /home/cloudera/Desktop/dataset1/sample.txt input/`
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP3/documentation/output-2.png)
 
-Now, I used the WordCount jar file to run the MapReduce job on the data file stored in the HDFS. I used the following command:
+-The process to extract the Jar file:
 
-- To run the MapReduce job:
-
- `hadoop jar /home/cloudera/WordCount.jar org.myorg.WordCount /user/cloudera/input/sample.txt /user/cloudera/output`
-
--To list the files in the output directory:
-
-`hadoop fs -ls /user/cloudera/output`
-
-- The output of first task in Hue:
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/5.png)
-
-
-The second use case in the ICP2 aims to count the frequency of words start with letter ‘a’. To do that, I update the word count java file by changing the Map fnction to perform the required task. I used the following code in the Map function:
-` public static class TokenizerMapper
-            extends Mapper<Object, Text, Text, IntWritable> {
-
-        private final static IntWritable one = new IntWritable(1);
-        private Text word = new Text();
-
-        public void map(Object key, Text value, Context context
-        ) throws IOException, InterruptedException {
-            StringTokenizer itr = new StringTokenizer(value.toString());
-            while (itr.hasMoreTokens()) {
-                String token = itr.nextToken();
-                if(token.startsWith("a")){
-                    word.set(token);
-                    context.write(word, one);
-                }
-            }
-        }
-    }`
-
--The output of second task:
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/6.png)
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP3/documentation/jar.png)
 
 ## iv. Datasets
-One dataset is provided within the lesson plan. The file is called sample.txt. As requested in the lesson plan, I used the same dataset to perform both use cases.
+Our datasets for this ICP are two text files contain matrices of numbers, matrix elements are entered in this format (M, m, n, Element) such as (M,0,2,10). M is the matrix name, 0 is the row number, 2 is the column number, 10 is the element.
+
+- Sample of dataset file:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP3/documentation/M-matrix.png)
 
 ## v. Conclusion
-In this class, I learned how to deal with the Cloudera platform and Hadoop Data File System (HDFS). Also, I learned the Hadoop MapReduce concept by using it to solve the given use cases. 
-
+In this class, I learned how to use Hadoop MapReduce to solve the matrix multiplication problem. Also, I learned how to run the Hadoop MapReduce program locally with Intellij and Maven. 
 
 ## References:
-[1]. Hadoop with Cloudera VM (the Word Count Example): https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Hadoop-with-Cloudera-VM-(the-Word-Count-Example)
+[1]. Matrix Multiplication with Hadoop: https://github.com/marufaytekin/MatrixMultiply
 
-[2]. HDFS Commands Guide: https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HDFSCommands.html
+[2]. Matrix Multiplication in MapReduce (Advanced) | Stanford University: https://www.youtube.com/watch?v=SMGETXHYCyM
 
+[3]. Matrix Multiplication using MapReduce (Arabic): https://www.youtube.com/watch?v=wyu671tBF6Y
 
-
+[4]. Run Hadoop program locally with Intellij and Maven: https://github.com/autopear/Intellij-Hadoop/blob/master/README.md
 
  
