@@ -110,6 +110,50 @@ public class Map
 
 ```
 
+
+-Reduce class running on IntelliJ IDE:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP3/documentation/Reduce.png)
+
+-Sample of Map class code:
+
+```
+
+public class Reduce
+        extends org.apache.hadoop.mapreduce.Reducer<Text, Text, Text, Text> {
+    @Override
+    public void reduce(Text key, Iterable<Text> values, Context context)
+            throws IOException, InterruptedException {
+        String[] value;
+        //key=(i,k),
+        //Values = [(M/N,j,V/W),..]
+        HashMap<Integer, Float> hashA = new HashMap<Integer, Float>();
+        HashMap<Integer, Float> hashB = new HashMap<Integer, Float>();
+        for (Text val : values) {
+            value = val.toString().split(",");
+            if (value[0].equals("M")) {
+                hashA.put(Integer.parseInt(value[1]), Float.parseFloat(value[2]));
+            } else {
+                hashB.put(Integer.parseInt(value[1]), Float.parseFloat(value[2]));
+            }
+        }
+        int n = Integer.parseInt(context.getConfiguration().get("n"));
+        float result = 0.0f;
+        float m_ij;
+        float n_jk;
+        for (int j = 0; j < n; j++) {
+            m_ij = hashA.containsKey(j) ? hashA.get(j) : 0.0f;
+            n_jk = hashB.containsKey(j) ? hashB.get(j) : 0.0f;
+            result += m_ij * n_jk;
+        }
+        if (result != 0.0f) {
+            context.write(null,
+                    new Text(key.toString() + "," + Float.toString(result)));
+        }
+    }
+}
+
+```
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP2/screenshots/3.png)
 
 - Output of the previous code, it shows all words start with letter "a":
