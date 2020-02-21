@@ -18,13 +18,12 @@ In this wiki, I explain what I have done in M1ICP4. In this class, we learned ho
 
 (4). Buckets (or Clusters): Data in each partition may be divided into Buckets based on the value of some column of the Table.
 
-
- which used to manage a project's build, reporting, and documentation. In the ICP, we used HDFS to store two text files, each file contains a matrix of numbers. Then, we used Hadoop MapReduce to apply matrix multiplication on the two text files and show the output.
-
+In the ICP, we used Hive to create Hive tables and perform queries for Use Cases based on Petrol, Olympics, and Movielens datasets. 
 
 ## ii. Objectives
 M1ICP2 objectives are as follows:
-1. To use the MapReduce concept to solve new problems.
-2. To learn how to implement and execute Hadoop MapReduce on IntelliJ.
+1. To use Hive to create tables and load datasets into tables.
+2. To learn how to implement and execute HiveQL.
+3. To learn how to join several tables and proform som complex queries using HiveQL.
 
 
