@@ -67,8 +67,42 @@ select distributer_name, year, (volume_in - volume_out) from petrol where (volum
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-77.png)
 
-**Query(1):** 
+
 
 ### Use Case (2): Olympics Dataset
+
+**Query(1):** Creation of table in Hive and loading of data
+
+- To create a table:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-1.png)
+
+- To load data:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-11.png)
+
+**Query(2):** Using the dataset list the total number of medals won by each country in swimming.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-2.png)
+
+**Query(3):** Display real-life number of medals India won year wise.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-3.png)
+
+**Query(4):** Find the total number of medals each country won display the name along with total medals.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-4.png)
+
+**Query(5):** Find the real-life number of gold medals each country won.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-5.png)
+
+**Query(5):** Which country got medals for Shooting, year-wise classification?
+
+```
+select country, year, SUM(total) from olympic where sport="Shooting", group by year, country; 
+```
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-6.png)
 
 ### Use Case (3): Movielens Dataset
