@@ -176,3 +176,24 @@ select movies.title, movies.genres,  AVG(ratings.rating) average_rating, users.g
 ```
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/bonus.png)
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/bonus2.png)
+
+
+## iv. Datasets
+Three datasets are provided within the lesson plan. The first dataset is the Petrol dataset which has 7 columns: distributer id, distributor name, amount in,amount out, volume in, volume out and year.
+
+The second dataset is the Olympic dataset which has 10 columns: athlete name, age, country, year, closing date,sport, gold medals, silver medals, bronze medals,and total medals.
+
+The third dataset is MovieLens which includes three tables movies, ratings, and users.
+
+## v. Conclusion
+In this class, I learned how to use Apache Hive. Also, I learned the HiveQL and how to use it to analyze different datasets.
+
+## References:
+
+[1]. APACHE HIVE: https://hive.apache.org/
+
+[2]. Apache Hive: https://cwiki.apache.org/confluence/display/Hive#Home-ApacheHive
+
+[3]. WHAT IS APACHE HIVE?: https://mapr.com/products/apache-hive/
+
+[4]. Hive - Introduction: https://www.tutorialspoint.com/hive/hive_introduction.htm
