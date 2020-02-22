@@ -97,7 +97,7 @@ select distributer_name, year, (volume_in - volume_out) from petrol where (volum
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-5.png)
 
-**Query(5):** Which country got medals for Shooting, year-wise classification?
+**Query(6):** Which country got medals for Shooting, year-wise classification?
 
 ```
 select country, year, SUM(total) from olympic where sport="Shooting", group by year, country; 
@@ -106,3 +106,30 @@ select country, year, SUM(total) from olympic where sport="Shooting", group by y
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t2-6.png)
 
 ### Use Case (3): Movielens Dataset
+
+**Query(1):**Create 3 tables called movies, ratings, and users. Load the data into tables.
+
+- To create movies table and load data into it:
+
+```
+select country, year, SUM(total) from olympic where sport="Shooting", group by year, country; 
+```
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-1.png)
+
+
+**Query(1):**
+
+
+
+**Query(1):**
+
+
+
+**Query(1):**
+
+
+
+**Query(1):**
+
+
