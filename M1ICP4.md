@@ -2,9 +2,9 @@
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M1ICP4
 
-Video Link:https://youtu.be/s6SkXp1Vsa4
+Video Link: https://youtu.be/s6SkXp1Vsa4
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/s6SkXp1Vsa4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 
 | Student Name | Class ID | Lab ID | Email |
 | :------: | :------: | :------: | :------: |
