@@ -2,7 +2,9 @@
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M1ICP4
 
-Video Link:https://youtu.be/sDKM6euShnk
+Video Link:https://youtu.be/s6SkXp1Vsa4
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/s6SkXp1Vsa4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 | Student Name | Class ID | Lab ID | Email |
 | :------: | :------: | :------: | :------: |
@@ -150,7 +152,7 @@ select title, genres from movies where genres="Action|Drama";
 
 
 
-**Query(3): ** For Ratings table: List movie ids of all movies with a rating equal to 5.
+**Query(3):**  For Ratings table: List movie ids of all movies with a rating equal to 5.
 
 ```SQL
 select movie_id, rating from ratings where rating=5.0;
