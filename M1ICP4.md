@@ -29,3 +29,27 @@ M1ICP2 objectives are as follows:
 ## iii. Approaches/Methods:
 
 ### Use Case (1): Petrol Dataset
+
+**Query(1):** Creation of table in Hive and loading of data:
+
+-To create a table:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-2.png)
+
+-To load data into the table:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-3.png)
+
+**Query(1):** 
+
+**Query(1):** 
+
+**Query(1):** 
+
+**Query(1):** 
+
+**Query(1):** 
+
+### Use Case (2): Olympics Dataset
+
+### Use Case (3): Movielens Dataset
