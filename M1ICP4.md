@@ -26,4 +26,6 @@ M1ICP2 objectives are as follows:
 2. To learn how to implement and execute HiveQL.
 3. To learn how to join several tables and proform som complex queries using HiveQL.
 
+## iii. Approaches/Methods:
 
+### Use Case (1): Petrol Dataset
