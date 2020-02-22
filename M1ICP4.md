@@ -107,7 +107,7 @@ select country, year, SUM(total) from olympic where sport="Shooting", group by y
 
 ### Use Case (3): Movielens Dataset
 
-**Query(1):**Create 3 tables called movies, ratings, and users. Load the data into tables.
+**Query(1):** Create 3 tables called movies, ratings, and users. Load the data into tables.
 
 - To create movies table and load data into it:
 
@@ -119,8 +119,27 @@ load data local inpath "/home/cloudera/desktop/movies.csv" into table movies;
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-1.png)
 
+- To create ratings table and load data into it:
 
-**Query(1):**
+```
+create table ratings (user_id INT, movie_id INT, rating FLOAT, timestamp STRING) row format delimited fields terminated by "," stored as textfile;
+
+load data local inpath "/home/cloudera/desktop/ratings.csv" into table ratings;
+```
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-2.png)
+
+- To create users table and load data into it:
+
+```
+create table users (user_id INT, gender STRING, occupation INT, zip_code INT) row format delimited fields terminated by "," stored as textfile;
+
+load data local inpath "/home/cloudera/desktop/users.text" into table users;
+```
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-3.png)
+
+**Query(2):**
 
 
 
