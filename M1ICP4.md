@@ -112,7 +112,9 @@ select country, year, SUM(total) from olympic where sport="Shooting", group by y
 - To create movies table and load data into it:
 
 ```
-select country, year, SUM(total) from olympic where sport="Shooting", group by year, country; 
+create table movies (movie_id INT, title STRING, genres STRING) row format delimited fields terminated by "," stored as textfile;
+
+load data local inpath "/home/cloudera/desktop/movies.csv" into table movies;
 ```
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-1.png)
