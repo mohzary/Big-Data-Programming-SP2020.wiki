@@ -56,7 +56,7 @@ M1ICP2 objectives are as follows:
 
 List all distributors who have this difference, along with the year and the difference which they have in that year.
 
-```
+```SQL
 select distributer_name, year, (volume_in - volume_out) from petrol where (volume_in - volume_out) > 500; 
 ```
 
@@ -99,7 +99,7 @@ select distributer_name, year, (volume_in - volume_out) from petrol where (volum
 
 **Query(6):** Which country got medals for Shooting, year-wise classification?
 
-```
+```SQL
 select country, year, SUM(total) from olympic where sport="Shooting", group by year, country; 
 ```
 
@@ -111,7 +111,7 @@ select country, year, SUM(total) from olympic where sport="Shooting", group by y
 
 - To create movies table and load data into it:
 
-```
+```SQL
 create table movies (movie_id INT, title STRING, genres STRING) row format delimited fields terminated by "," stored as textfile;
 
 load data local inpath "/home/cloudera/desktop/movies.csv" into table movies;
@@ -121,7 +121,7 @@ load data local inpath "/home/cloudera/desktop/movies.csv" into table movies;
 
 - To create ratings table and load data into it:
 
-```
+```SQL
 create table ratings (user_id INT, movie_id INT, rating FLOAT, timestamp STRING) row format delimited fields terminated by "," stored as textfile;
 
 load data local inpath "/home/cloudera/desktop/ratings.csv" into table ratings;
@@ -131,7 +131,7 @@ load data local inpath "/home/cloudera/desktop/ratings.csv" into table ratings;
 
 - To create users table and load data into it:
 
-```
+```SQL
 create table users (user_id INT, gender STRING, occupation INT, zip_code INT) row format delimited fields terminated by "," stored as textfile;
 
 load data local inpath "/home/cloudera/desktop/users.text" into table users;
@@ -159,10 +159,20 @@ select movie_id, rating from ratings where rating=5.0;
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-5.png)
 
-**Query(4):**
+**Query(4):** Find top 11 average rated "Action" movies with descending order of rating.
 
+```SQL
+select movies.movie_id, movies.title, AVG(ratings.rating) average_rating from movies as movies join ratings as ratings on (movies.movies_id = ratings.movies_id) where movies.genres="Action" group by movies.movie_id, movies.title order by average_rating DESC LIMIT 11;
+```
 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-6.png)
 
-**Query(1):**
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-66.png)
 
+**Query(5): Bonus** List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
 
+```SQL
+select movies.title, movies.genres,  AVG(ratings.rating) average_rating, users.gender from movies as movies join ratings as ratings on (movies.movies_id = ratings.movies_id) join users as users on (ratings.user_id = users.user_id) where( (movies.genres="Action" or movies.genres="Drama") and((ratings.rating>4.4) and (ratings.rating>4.9)) and (users.gender = "M"))  group by movies.movie_id, movies.title, movies.genres, users.gender;
+```
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/bonus.png)
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/bonus2.png)
