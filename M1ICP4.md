@@ -56,7 +56,10 @@ M1ICP2 objectives are as follows:
 
 List all distributors who have this difference, along with the year and the difference which they have in that year.
 
-``select distributer_name, year, (volume_in - volume_out) from petrol where (volume_in - volume_out) > 500; ``
+```
+select distributer_name, year, (volume_in - volume_out) from petrol where (volume_in - volume_out) > 500; 
+```
+
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-7.png)
 
