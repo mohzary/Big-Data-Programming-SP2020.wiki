@@ -1,7 +1,8 @@
 **M1ICP4: Hive**
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M1ICP4
-Video Link:
+
+Video Link:https://youtu.be/sDKM6euShnk
 
 | Student Name | Class ID | Lab ID | Email |
 | :------: | :------: | :------: | :------: |
@@ -159,7 +160,7 @@ select movie_id, rating from ratings where rating=5.0;
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-5.png)
 
-**Query(4):** Find top 11 average rated "Action" movies with descending order of rating.
+**Query(4):**  Find top 11 average rated "Action" movies with descending order of rating.
 
 ```SQL
 select movies.movie_id, movies.title, AVG(ratings.rating) average_rating from movies as movies join ratings as ratings on (movies.movies_id = ratings.movies_id) where movies.genres="Action" group by movies.movie_id, movies.title order by average_rating DESC LIMIT 11;
@@ -172,7 +173,7 @@ select movies.movie_id, movies.title, AVG(ratings.rating) average_rating from mo
 **Query(5): Bonus** List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
 
 ```SQL
-select movies.title, movies.genres,  AVG(ratings.rating) average_rating, users.gender from movies as movies join ratings as ratings on (movies.movies_id = ratings.movies_id) join users as users on (ratings.user_id = users.user_id) where( (movies.genres="Action" or movies.genres="Drama") and((ratings.rating>4.4) and (ratings.rating>4.9)) and (users.gender = "M"))  group by movies.movie_id, movies.title, movies.genres, users.gender;
+select movies.title, movies.genres,  AVG(ratings.rating) average_rating, users.gender from movies as movies join ratings as ratings on (movies.movies_id = ratings.movies_id) join users as users on (ratings.user_id = users.user_id) where( (movies.genres="Action" or movies.genres="Drama") and((ratings.rating>4.4) and (ratings.rating<4.9)) and (users.gender = "M"))  group by movies.movie_id, movies.title, movies.genres, users.gender;
 ```
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/bonus.png)
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/bonus2.png)
