@@ -139,15 +139,27 @@ load data local inpath "/home/cloudera/desktop/users.text" into table users;
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-3.png)
 
-**Query(2):**
+**Query(2):** For movies table: List all movies with a genre of movie is “Action” and “Drama”.
+
+```SQL
+select title, genres from movies where genres="Action|Drama";
+
+```
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-4.png)
 
 
 
-**Query(1):**
+**Query(3): ** For Ratings table: List movie ids of all movies with a rating equal to 5.
 
+```SQL
+select movie_id, rating from ratings where rating=5.0;
 
+```
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-55.png)
 
-**Query(1):**
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t3-5.png)
+
+**Query(4):**
 
 
 
