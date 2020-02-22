@@ -40,13 +40,29 @@ M1ICP2 objectives are as follows:
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-3.png)
 
-**Query(1):** 
+**Query(2):** In real life what is the total amount of petrol in volume sold by every distributor?
 
-**Query(1):** 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-4.png)
 
-**Query(1):** 
+**Query(3):** Which are the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in volume by them individually?
 
-**Query(1):** 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-5.png)
+
+**Query(4):** Find real-life 10 distributor name who sold petrol in the least amount.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-6.png)
+
+**Query(5):** The constraint to this query is the difference between volumeIN and volumeOuT is illegal in real life if greater than 500. As we see all distributors are receiving patrols on every next cycle.
+
+List all distributors who have this difference, along with the year and the difference which they have in that year.
+
+`select distributer_name, year, (volume_in - volume_out) from petrol where (volume_in - volume_out) > 500; `
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-7.png)
+
+-The result shows no records for such illegal activities, so I changed the limit to 350 and I got this result:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP4/documentation/t1-77.png)
 
 **Query(1):** 
 
