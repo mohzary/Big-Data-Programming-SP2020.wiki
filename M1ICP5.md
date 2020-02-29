@@ -171,11 +171,12 @@ In **exercise 3** I choose Shakespeare dataset to create a new table in MySQL se
 
 * **Query 1** Statistics query to show some information about table in Hive:
 
--Output: we can see in the result  number of file, rows, and data size in import_shakespeare table.
+* * -Output: we can see in the result number of files, rows, and data size in import_shakespeare table.
 
-'''SQL
-Select
-'''
+```SQL
+
+Analyze table import_sakespeare compute statistics;
+```
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part-3-44.png) 
 
