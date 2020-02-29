@@ -50,6 +50,22 @@ In **exercise 1** we performed two tasks. First, we create a table in MySQL serv
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-5.png)
 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-55.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-555.png)
+
+**Step(6):** To create a new table in MySQL database in order to export data from HDFS into this new table. I created a new table called export books in the icp5 database.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-6.png)
+
+**Step(7):** To export data from HDFS into the export books table in the MySQL server.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-7.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-77.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-777.png)
+
 ## iv. Datasets
 
 
