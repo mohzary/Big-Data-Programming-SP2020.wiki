@@ -141,7 +141,47 @@ In **exercise 2** we create a table in Apache Hive and export its content into t
 -Output:
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part2-5.png)
+
+### In Class Exercise - Part(3):
+
+In **exercise 3** I choose Shakespeare dataset to create a new table in MySQL server and import data into Hive table. 
+
+**Step(1):** I create a new table called Shakespeare in MySQL server, after that I load the data into it from Shakespeare text file that is provided within the class plan. 
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-3-1.png)
+
+**Step(2):** To import data from a table in MySQL to hive. So, I import data into a new table called import Shakespear.
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-3-2.png)
  
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-3-22.png)
+
+-Output: imported table is in the Hive warehouse:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-3-222.png)
+
+
+**Step(3):** To perform 3 different queries on imported data in Hive:
+
+* **Query 1** Statistics query to show some information about table in Hive:
+
+-Output: we can see in the result  number of file, rows, and data size in import_shakespeare table.
+
+'''SQL
+Select
+'''
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part-3-44.png) 
+
+* **Query 1**
+* **Query 1**
+
 ## iv. Datasets
 
 
