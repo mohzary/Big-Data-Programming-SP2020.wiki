@@ -10,6 +10,10 @@ Video Link:
 | :------: | :------: | :------: | :------: |
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
 
+
+![](https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_333fc3110d557923e1d6d487738d1f57/apache-sqoop.jpg)
+
+
 ## i. Introduction
 In this wiki, I explain what I have done in M1ICP5. In this class, we learned how to use the Apache Sqoop.Sqoop is a tool designed to transfer structured data between Hadoop and relational database servers such as MySQL and Oracle. It is an ETL tool that helps to extract data from non-Hadoop data stores, transform the data into a form usable by Hadoop, and then load the data into HDFS. In the ICP, we used Sqoop to import data from MySQL server into HDFS, and export tables from HDFS to MySQL. Also, we learn how to use Sqoop to import data from MySQL server into Hive tables, and export tables from Hive to MySQL.
 
