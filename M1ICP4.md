@@ -10,6 +10,9 @@ Video Link: https://youtu.be/s6SkXp1Vsa4
 | :------: | :------: | :------: | :------: |
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
 
+
+![](https://image.slidesharecdn.com/hiveppt-140915035008-phpapp02/95/hive-hadoop-1-638.jpg?cb=1410753189)
+
 ## i. Introduction
 In this wiki, I explain what I have done in M1ICP4. In this class, we learned how to use the Apache Hive. Hive is developed by Facebook as a data warehouse software built on top of Apache Hadoop for providing data query and analysis. Hive provides a HiveQL query language to do MapReduce operations. It stores schema in a database and processed data into HDFS. Hive data is organized into: 
 
