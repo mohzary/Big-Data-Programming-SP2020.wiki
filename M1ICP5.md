@@ -222,3 +222,5 @@ In the ICP, we used Sqoop to import data from MySQL server into HDFS, and export
 [2]. Sqoop - Export: https://www.tutorialspoint.com/sqoop/sqoop_export.htm
 
 [3]. REGEXP_replace: https://www.revisitclass.com/hadoop/string-replace-functions-in-apache-hive-with-examples/
+
+[4]. REGEXP_REPLACE 2: https://docs.oracle.com/cd/B19306_01/server.102/b14200/functions130.htm
