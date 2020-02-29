@@ -30,39 +30,73 @@ In **exercise 1** we performed two tasks. First, we create a table in MySQL serv
 
 **Step(1):** To start the MySQL service and access MySQL shell:
 
+-Output:
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-1.png)
 
 **Step(2):** To list databases if already existing, create a new database and use it for ICP5 exercises. I created a new database called icp5 for this purpose.
+
+-Output:
+
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-2.png)
 
 **Step(3):** To create a new table in MySQL server. I created a new table called books and I inserted 3 records into the table. It has 3 columns which are id, name, and author name.
 
+-Output:
+
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-3.png)
 
 **Step(4):** To use Sqoop to import a table from RDBMS to HDFS. I used the books table in MySQL server to perform the importing operation. 
 
+-Output:
+
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-4.png)
+
+-Output:
+
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-44.png)
 
 **Step(5):** To show the imported table is in HDFS, you can see in the screenshot below the books table is already listed under the HDFS root directory.
 
+-Output:
+
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-5.png)
 
+-Output:
+
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-55.png)
+
+-Output:
+
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-555.png)
 
 **Step(6):** To create a new table in MySQL database in order to export data from HDFS into this new table. I created a new table called export books in the icp5 database.
 
+-Output:
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-6.png)
 
 **Step(7):** To export data from HDFS into the export books table in the MySQL server.
 
+-Output:
+
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-7.png)
 
+-Output:
+
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-77.png)
+
+-Output:
+
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-777.png)
 
