@@ -6,6 +6,8 @@ Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/mas
 | :------: | :------: | :------: | :------: |
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
 
+![](https://dwgeek.com/wp-content/uploads/2016/10/Basic-Hadoop-HDFS-Filesystem-Operations-e1477898937624.jpg) ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgwieLa6eJoqv51X1U2gWtf8FVUdQojdLna6RNOqvQKLPXEg-c&s)
+
 ## i. Introduction
 In this wiki, I explain what I have done in M1ICP3. In this class, we learned how to use the Apache Maven, which used to manage a project's build, reporting, and documentation. In the ICP, we used HDFS to store two text files, each file contains a matrix of numbers. Then, we used Hadoop MapReduce to apply matrix multiplication on the two text files and show the output.
 
