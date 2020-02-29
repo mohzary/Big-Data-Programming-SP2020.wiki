@@ -100,6 +100,44 @@ In **exercise 1** we performed two tasks. First, we create a table in MySQL serv
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-777.png)
 
+### In-Class Exercise - Part(2):
+
+In **exercise 2** we create a table in Apache Hive and export its content into target table in MySQL server database via Sqoop.
+
+**Step(1):** To start I created a new table called employees, and I loaded data into it from a local text file.
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part2-1.png)
+
+**Step(2):** To check Hive table location, so I list Hive warehouse contents using Hadoop commands. In the screenshot below, you can see the employees table and the text file in the Hive warehouse.
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part2-2.png)
+
+**Step(3):** To create a target table in the MySQL server database to receive the exported data, I created a new table called employees as well.
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part2-3.png)
+
+**Step(4):** To export table from the Apache Hive database to the MySQL database table. I used Sqoop to export employees table from Hive to MySQL server.
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part2-4.png)
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part2-44.png)
+
+**Step(5):** To show the output in MySQL server, as shown in the screenshot below, exporting data from Hive to MySQL was completed successfully.
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part2-5.png)
+ 
 ## iv. Datasets
 
 
