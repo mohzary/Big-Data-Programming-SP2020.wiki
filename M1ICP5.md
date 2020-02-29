@@ -16,9 +16,11 @@ In this wiki, I explain what I have done in M1ICP5. In this class, we learned ho
 
 ## ii. Objectives
 M1ICP2 objectives are as follows:
-1. To use Hive to create tables and load datasets into tables.
-2. To learn how to implement and execute HiveQL.
-3. To learn how to join several tables and proform som complex queries using HiveQL.
+1. To use Sqoop to import data from MySQL server into HDFS.
+2. To use Sqoop to export tables from HDFS to MySQL.
+3. To use Sqoop to import data from MySQL server into Hive tables.
+4. To use Sqoop to export tables from Hive to MySQL.
+
 
 ## iii. Approaches/Methods:
 
