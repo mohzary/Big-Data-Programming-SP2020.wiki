@@ -171,7 +171,7 @@ In **exercise 3** I choose Shakespeare dataset to create a new table in MySQL se
 
 * **Query 1** Statistics query to show some information about table in Hive:
 
-* * -Output: we can see in the result number of files, rows, and data size in import_shakespeare table.
+-Output: we can see in the result number of files, rows, and data size in import_shakespeare table.
 
 ```SQL
 
@@ -180,21 +180,45 @@ Analyze table import_sakespeare compute statistics;
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part-3-44.png) 
 
-* **Query 1**
-* **Query 1**
+* **Query 2** To perform wordcount on import_shakespeare table text columns and show the result, I used the following query to do that:
 
-## iv. Datasets
+```SQL
 
+SELECT word, COUNT(1) as count FROM(SELECT EXPLODE(SPLIT(article, '\\s')) AS word FROM import_shakespeare) w GROUP BY word;
+```
+-Output:
 
-## v. Conclusion
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-5.png)
 
+-output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-55.png)
+
+-Output:
+ 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-555.png)
+
+* **Query 3** To perform an identifying pattern query on import_shakespeare table, for this task I used regexp_replace to replace the word (Gentleman) by (Hello world form Hive).
+
+```SQL
+
+SELECT regexp_replace(article,"Gentleman","Hello world form Hive") FROM import_shakespeare;
+```
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-66.png)
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part3-6.png)
+
+## iv. Conclusion
+
+In the ICP, we used Sqoop to import data from MySQL server into HDFS, and export tables from HDFS to MySQL. Also, we learn how to use Sqoop to import data from MySQL server into Hive tables, and export tables from Hive to MySQL.
 
 ## References:
 
-[1]. 
+[1]. Sqoop - Import: https://www.tutorialspoint.com/sqoop/sqoop_import.htm
 
-[2]. 
+[2]. Sqoop - Export: https://www.tutorialspoint.com/sqoop/sqoop_export.htm
 
-[3].
-
-[4].
+[3]. REGEXP_replace: https://www.revisitclass.com/hadoop/string-replace-functions-in-apache-hive-with-examples/
