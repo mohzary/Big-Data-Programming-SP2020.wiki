@@ -6,8 +6,7 @@ Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/mas
 | :------: | :------: | :------: | :------: |
 | Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
 
-
-![](https://banner2.cleanpng.com/20180811/ie/kisspng-apache-hadoop-logo-hadoop-distributed-file-system-big-data-weekly-quiz-getindata-5b6e73c46d0f95.0828181915339652524467.jpg)
+![](https://engineering.fb.com/wp-content/uploads/2008/06/hadoop1.png)
 
 ## i. Introduction
 In this wiki, I explain what I have done in M1ICP2. In this class, we learned two of the Hadoop Eco-system components which are Hadoop Distributed File System (HDFS) and Hadoop MapReduce. Hadoop Distributed File System (HDFS) is the data storage system used in Hadoop Eco-system. So, dataset files in HDFS can be accessed by other Hadoop applications such as MapReduce, Hive, and Apache Pig. In HDFS, data is distributed and replicated over multiple data nodes (machines) in the cluster. HDFS uses master/slave architecture and it consists of one NameNode (aka master server) and multiple DataNodes. NameNode is responsible for opening, closing, and renaming files and directories. DataNodes perform other operations like read and write requests from the clients. 
