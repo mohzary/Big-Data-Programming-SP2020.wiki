@@ -1,4 +1,4 @@
-**M1ICP4: Apache Sqoop**
+**M1ICP5: Apache Sqoop**
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M1ICP5
 
