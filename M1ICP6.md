@@ -15,9 +15,9 @@ Video Link:
 
 
 ## i. Introduction
-In this wiki, I explain what I have done in M1ICP6. In this class, we learned about Apache Lucene & Apache Solr. Apache Lucene is an open-source library used to search and index data. It provides useful search methods such as synonyms, stopwords using similarity and proximity. It helps to provide search functionality to an application or website since it is a full-text search library. Once we add content to a full-text index. Apache Lucene will allow us to perform queries on this index. It uses an inverted index to achieve fast search responses.
+In this wiki, I explain what I have done in M1ICP6. In this class, we learned about Apache Lucene & Apache Solr. Apache Lucene is an open-source library used to search and index data. It provides useful search methods such as synonyms, stopwords using similarity and proximity. It helps to provide search functionality to an application or website since it is a full-text search library. Once we add content to a full-text index. Apache Lucene will allow us to perform queries on this index. It uses an inverted index to achieve fast search responses. Apache Solr is a search server with a REST-like API. We can save documents in it and query it via HTTP GET and receive JSON, XML, CSV or binary results.
 
- In the ICP, we used Sqoop to import data from MySQL server into HDFS, and export tables from HDFS to MySQL. Also, we learn how to use Sqoop to import data from MySQL server into Hive tables, and export tables from Hive to MySQL.
+In the ICP, we used Apache Solr to generate a new schema, edit schema config xml file, create an instance and collection, store documents and query them. We used Films and Books datasets in the ICP.
 
 
 ## ii. Objectives
