@@ -21,11 +21,11 @@ In the ICP, we used Apache Solr to generate a new schema, edit schema config xml
 
 
 ## ii. Objectives
-M1ICP2 objectives are as follows:
-1. To use Sqoop to import data from MySQL server into HDFS.
-2. To use Sqoop to export tables from HDFS to MySQL.
-3. To use Sqoop to import data from MySQL server into Hive tables.
-4. To use Sqoop to export tables from Hive to MySQL.
+M1ICP6 objectives are as follows:
+1. To use Apache Solr to generate a new schema.
+2. To use Apache Solr to edit schema config xml file.
+3. To use Apache Solr to create an instance and collection.
+4. To use Apache Solr to store documents and query them using the Solr user-interface.
 
 
 ## iii. Approaches/Methods:
