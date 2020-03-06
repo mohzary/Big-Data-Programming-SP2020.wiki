@@ -72,42 +72,7 @@ In **exercise 1** we used films dataset to practice the ICP objectives. Films da
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part1-5.png)
 
 
-**Step(5):** To show the imported table is in HDFS, you can see in the screenshot below the books table is already listed under the HDFS root directory.
-
+**Step(5):** To perform 5 different quries on the films dataset using Solr user-interface:
 -Output:
 
 
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-5.png)
-
--Output:
-
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-55.png)
-
--Output:
-
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-555.png)
-
-**Step(6):** To create a new table in MySQL database in order to export data from HDFS into this new table. I created a new table called export books in the icp5 database.
-
--Output:
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-6.png)
-
-**Step(7):** To export data from HDFS into the export books table in the MySQL server.
-
--Output:
-
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-7.png)
-
--Output:
-
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-77.png)
-
--Output:
-
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP5/Documentation/part1-777.png)
