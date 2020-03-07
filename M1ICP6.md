@@ -104,6 +104,73 @@ In **exercise 1** we used films dataset to practice the ICP objectives. Films da
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part1-6-5.png)
 
+### In Class Exercise - Part(2):
+
+In **exercise 2** we used books dataset, it consists of  9 attributes which are id, cat, name, price, inStock, author, series_t, sequence_i, andgenre_s. Similar to what I have done in part 1, I follow the same steps to conduct part 2. First, I generate a new schema called books. After that, I edit its schema config XML file and insert the missing fields into it. Then, I create  books instance and books collection. Finally, I load dataset documents and query them using the Solr user-interface. 
+
+**Step(1):** To to generate a new schema:
+ 
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-1.png)
+
+
+**Step(2):** To edit schema config xml file.
+
+-Output:
+
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-2.png)
+
+
+**Step(3):** To create Films instance and collection.
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-3.png)
+
+
+**Step(4):** To to load dataset documents via Solr user-interface
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-4.png)
+
+-Output:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-44.png)
+
+
+**Step(5):** To perform 5 different quries on the Books dataset using Solr user-interface:
+
+**Query(1):** To use AND operator and range query to search for fantasy books which prices are less than 10.00:
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-5-1.png)
+
+**Query(2):** To use OR operator and multi term query to search for books that are scientific and available in stock
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-5-2.png)
+
+**Query(3):**  To use Fuzzy search to find word that are similar in spelling to (king)
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-5-3.png)
+
+**Query(4):** To use proximity search to search for phrasees that are similar to (Game)
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-5-4.png)
+
+**Query(5):** To use single term query to search for books with a series name (The Game of Thrones)
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-5-5.png)
 
 
 
