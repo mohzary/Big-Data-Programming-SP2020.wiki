@@ -123,7 +123,7 @@ In **exercise 2** we used the books dataset, it consists of  9 attributes which 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part2-2.png)
 
 
-**Step(3):** To create Films instance and collection.
+**Step(3):** To create books instance and collection.
 
 -Output:
 
