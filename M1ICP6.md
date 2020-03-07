@@ -73,6 +73,37 @@ In **exercise 1** we used films dataset to practice the ICP objectives. Films da
 
 
 **Step(5):** To perform 5 different quries on the films dataset using Solr user-interface:
+
+**Query(1):** To perform Fuzzy search query to search for words that are similar in spelling to dog
+
 -Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/p1-6-1.png)
+
+**Query(2):** To perform proximity search to find phrases and terms that are similar to word (potter)
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part1-6-2.png)
+
+**Query(3):**  To use OR operator to find films that are in drama or comedy categories.
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part1-6-3.png)
+
+**Query(4):** To perform single term query using genre column to return films in Horror category
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/p1-6-4.png)
+
+**Query(5):** To perform AND operator query on two columns using director name and genre columns
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP6/Documentation/part1-6-5.png)
+
+
 
 
