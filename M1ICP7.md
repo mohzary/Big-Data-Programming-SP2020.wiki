@@ -243,6 +243,8 @@ select * from cases;
 
 ## iv. Conclusion
 
+In the ICP, we used Apache Cassandra to create a new keyspace, define our replication strategy and a replication factor in order to determine the number of replicas. Also, we create two tables for two different datasets. We load data into two tables. Then, we perform queries using cqlsh. I used employees and COVID-19 datasets to complete the ICP tasks.
+
 
 ## References:
 
