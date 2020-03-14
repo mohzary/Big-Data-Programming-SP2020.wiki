@@ -58,6 +58,25 @@ sudo apt-get install Cassandra
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/installation-macOS.png)
 
+**Creating a new Keyspace**: 
+
+I created a new KeySpace called icp7 using cqlsh, I define the replication strategy to be simple and the replication factor to be 1. After that, I used (use) command to select icp7 to be my keyspace.
+
+```SQL
+cqlsh
+
+CREATE KEYSPACE icp7 WITH REPLICATION = {'class' : 'SimpleStrategy' , 'replication_factor' : 3 };
+
+use icp7;
+```
+
+- Output: creating icp7 keyspace
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/create-keyspace-icp7.png)
+
+-Output: using icp7 as my keyspace
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/use-keyspace-icp7.png)
 
 ## iv. Conclusion
 
