@@ -27,3 +27,5 @@ Video Link:
 
 
 ## References:
+
+[1] COVID-19 Dataset: https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_daily_reports/03-13-2020.csv
