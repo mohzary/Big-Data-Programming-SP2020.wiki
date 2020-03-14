@@ -246,4 +246,8 @@ select * from cases;
 
 ## References:
 
-[1] COVID-19 Dataset: https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_daily_reports/03-13-2020.csv
+[1] What is Cassandra: http://cassandra.apache.org/
+
+[2] The Cassandra Query Language (CQL): http://cassandra.apache.org/doc/latest/cql/index.html
+
+[3] COVID-19 Dataset: https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_daily_reports/03-13-2020.csv
