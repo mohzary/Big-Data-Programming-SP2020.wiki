@@ -65,7 +65,7 @@ I created a new KeySpace called icp7 using cqlsh, I define the replication strat
 ```SQL
 cqlsh
 
-CREATE KEYSPACE icp7 WITH REPLICATION = {'class' : 'SimpleStrategy' , 'replication_factor' : 3 };
+CREATE KEYSPACE icp7 WITH REPLICATION = {'class' : 'SimpleStrategy' , 'replication_factor' : 1 };
 
 use icp7;
 ```
