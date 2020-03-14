@@ -16,9 +16,21 @@ Video Link:
 
 ## i. Introduction
 
+In this wiki, I explain what I have done in M1ICP7. In this class, we learned about Apache Cassandra. Apache Cassandra is an open-source distributed database management system. It is designed to manage massive amounts of data. It is a type of NoSQL database which means it is schema-free and it can support data replication across many commodity servers. Apache Cassandra is scalable, fault-tolerant, and consistent. Also, it is created to run on inexpensive commodity hardware to perform fast writes.
+
+Users can interact with Apache Cassandra via Cassandra query language shell (cqlsh) in order to define a schema,
+load data, and execute a query.
+
+In the ICP, we used Apache Cassandra to create a new keyspace, define our replication strategy and a replication factor in order to determine the number of replicas. Also, we create two tables for two different datasets. We load data into two tables. Then, we perform queries using cqlsh.
 
 ## ii. Objectives
 
+M1ICP7 objectives are as follows:
+
+1. To install Apache Cassandra.
+2. To use cqlsh to create a new keyspace.
+3. To use cqlsh to create tables.
+4. To use cqlsh to load data into our space and perform queries.
 
 ## iii. Approaches/Methods:
 
