@@ -111,24 +111,54 @@ select * from employees;
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/query1.png) 
  
-**Query (2):** To list the name,salary of the employees who are clerks.
+**Query (2):** To list the name, and salary of the employees who are clerks.
 
 ```SQL
+
     select lastname, salary from employees where jobtitle = 'manager' ALLOW FILTERING;
-   
-**Query (3):** To List the name,job,salary of every employee joined on ‘february 18,2000’,
+
+```
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/query2.png)
+  
+**Query (3):** To list the name, job, salary of every employee joined on February 18, 2000
 
 ```SQL
+
    select lastname, jobtitle, salary from employees where hiredate='2000-02-18' ALLOW FILTERING;
-   
-**Query (4):** ToList name and annual salary of all the employees.
+
+```
+ 
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/query3.png)
+
+ 
+**Query (4):** To list the name and annual salary of all the employees.
 
 ```SQL
+
    select lastname, salary from employees;
-   
-**Query (5):** To Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.
+
+```
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/query4.png)
+  
+**Query (5):** To display employees’ names, salary and manager values of those employees whose salary is 45000 from employees table using SELECT statement.
+
+```SQL
 
    select lastname, salary, managerid from employees where salary=45000 ALLOW FILTERING;
+
+```
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/query5.png)
 
 ## iv. Conclusion
 
