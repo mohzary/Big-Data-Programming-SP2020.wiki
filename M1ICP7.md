@@ -70,13 +70,34 @@ CREATE KEYSPACE icp7 WITH REPLICATION = {'class' : 'SimpleStrategy' , 'replicati
 use icp7;
 ```
 
-- Output: creating icp7 keyspace
+-Output: creating icp7 keyspace
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/create-keyspace-icp7.png)
 
 -Output: using icp7 as my keyspace
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/use-keyspace-icp7.png)
+
+**To create employees table and load data**: 
+
+After I created the keyspace, I created a new table called employees. It has 8 columns to represent employees' information. After that, I load data into using the employees' dataset that was provided within the lesson plan.
+
+```SQL
+create table icp7.employees (employee_id int PRIMARY KEY, department text, lastname text, year_with_company int, hiredate text, jobtitle text, salary int, managerid int);
+
+copy employees (employee_id, department, lastname, year_with_company, hiredate, jobtitle, salary, managerid) from '/home/mohzary/employee_entries.csv' with DELIMITER='|' AND HEADER=TRUE;
+
+select * from employees;
+
+```
+
+-Output: creating employees table
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/create-table-employees.png)
+
+-Output: Loading data into employees table, and show the employees information in the table
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/load-data.png)
 
 ## iv. Conclusion
 
