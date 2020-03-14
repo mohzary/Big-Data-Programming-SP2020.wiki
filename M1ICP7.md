@@ -99,6 +99,37 @@ select * from employees;
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/load-data.png)
 
+**To perform 5 queries on the employees' table**: 
+
+**Query (1):** To list the employee id, employee last name, job title, and hire date of employees from the employees' table
+
+```SQL
+      select employee_id, lastname, jobtitle, hiredate from employees;    
+```
+
+-Output:  
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/query1.png) 
+ 
+**Query (2):** To list the name,salary of the employees who are clerks.
+
+```SQL
+    select lastname, salary from employees where jobtitle = 'manager' ALLOW FILTERING;
+   
+**Query (3):** To List the name,job,salary of every employee joined on ‘february 18,2000’,
+
+```SQL
+   select lastname, jobtitle, salary from employees where hiredate='2000-02-18' ALLOW FILTERING;
+   
+**Query (4):** ToList name and annual salary of all the employees.
+
+```SQL
+   select lastname, salary from employees;
+   
+**Query (5):** To Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.
+
+   select lastname, salary, managerid from employees where salary=45000 ALLOW FILTERING;
+
 ## iv. Conclusion
 
 
