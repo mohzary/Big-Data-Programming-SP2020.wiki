@@ -179,31 +179,67 @@ first, I create an index using last name column to perform this query:
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/query6.png)
 
-   
-    //Import any data from the given data set and apply any commands like above.
-    //COVID19.csv dataset
+**Importing a new datset**: 
+  
+I used COVID-19 dataset for this part. John Hopkins University in Baltimore has created a dataset showing the confirmed coronavirus cases worldwide.
 
-//To create KEYSPACE:
+
+**Creating a new Keyspace**: 
+
+I created a new KeySpace called covid19 using cqlsh, I define the replication strategy to be simple and the replication factor to be 3. After that, I used (use) command to select covid19 to be my keyspace.
+
+```SQL
+
 cqlsh
+
 CREATE KEYSPACE covid19 WITH REPLICATION = {'class' : 'SimpleStrategy' , 'replication_factor' : 3 };
 
-//To use keyspace:
 use covid19;
 
-//To create covid19 cases table:
-//columns:id, ProvinceORState,CountryOrRegion,LastUpdate,Confirmed,Deaths,Recovered,Latitude,Longitude
+``` 
+-Output: creating covid19 keyspace
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/case2-create-keyspace.png)
+
+-Output: Using covid19 keyspace
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/case2-use-keyspace.png)
+
+**To create covid19 cases table:** I created a new table called cases, it consists of 9 attributes which are id, province or state name, country or region name, last update time, number of confirmed cases, number of deaths, number of recovered cases, and geographic information of the province such as latitude and longitude.
+
+```SQL
 create table covid19.cases (id int PRIMARY KEY, ProvinceORState text, CountryOrRegion text, LastUpdate text, Confirmed int, Deaths int, Recovered int, Latitude float, Longitude float);
+``` 
+-Output:
 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/case2-create-table.png)
 
-//To load data from local file
+**To load data from local file**
+
+```SQL
+
 copy cases (id, ProvinceORState, CountryOrRegion, LastUpdate, Confirmed, Deaths, Recovered, Latitude, Longitude) from '/home/mohzary/covid19.csv' with DELIMITER=',' AND HEADER=TRUE;
 
 select * from cases;
 
-//Quries list:
-//Query (1): List the Country name, Last Update time, number of Confirmed, Deaths, and Recovered cases in saudi Arabia  from the cases table.
-      select CountryOrRegion, LastUpdate, Confirmed, Deaths, Recovered from cases where CountryOrRegion = 'Saudi Arabia' ALLOW FILTERING;    
+``` 
 
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/case2-load-data.png)
+
+
+**Query (1):** I perform one query to show the country name, last update time, number of confirmed, deaths, and recovered cases in Saudi Arabia from the cases table.
+
+```SQL
+
+ select CountryOrRegion, LastUpdate, Confirmed, Deaths, Recovered from cases where CountryOrRegion = 'Saudi Arabia' ALLOW FILTERING;    
+
+``` 
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/case2-query1.png)
 
 ## iv. Conclusion
 
