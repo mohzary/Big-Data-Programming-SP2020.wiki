@@ -34,6 +34,30 @@ M1ICP7 objectives are as follows:
 
 ## iii. Approaches/Methods:
 
+**Apache Cassandra Installation**: 
+
+I used the following commands to install Apache Cassandra on my PC:
+
+```shell
+
+echo "deb https://downloads.apache.org/cassandra/debian 36x main" | sudo tee -a /etc/apt/sources.list.d/cassandra.sources.list
+
+curl https://downloads.apache.org/cassandra/KEYS | sudo apt-key add -
+
+sudo apt-get update
+
+sudo apt-get install Cassandra
+
+```
+
+-Output: Apache Cassandra installed on my Ubuntu machine:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/installation-ubuntu.png)
+
+-Output: Apache Cassandra installed on my Mac machine:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M1ICP7/Documentation/installation-macOS.png)
+
 
 ## iv. Conclusion
 
