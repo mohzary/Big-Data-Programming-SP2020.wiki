@@ -38,11 +38,17 @@ M2ICP1 objectives are as follows:
 
 To Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.
 
-For task 1 I write spark program using Scala to perform word counts on text data. First, I retrieved text data from Centers for Disease Control and Prevention agency website about Covid-19 and how we can protect ourselves from getting sick.
+For task 1 I write spark program using Scala to perform word count on text data. First, I retrieved text data from Centers for Disease Control and Prevention agency website about Covid-19 and how we can protect ourselves from getting sick.
 
 -Dataset file:
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/datasetfile.png)
+
+After that, I write a program to perform word count. I created spark context which is considered as an entry point to spark and it help connecting to spark cluster. After that, I used textFile() method to load data into spark and create distributed collection of data.
+
+- My word count code:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/code.png)
 
 ## iv. Conclusion
 
