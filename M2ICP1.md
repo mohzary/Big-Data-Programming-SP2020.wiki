@@ -17,14 +17,19 @@ Video Link:
 In this wiki, I explain what I have done in M2ICP1. In this class, we learned about Apache Spark. Apache Spark is an open-source analytics engine built on top of Hadoop MapReduce and designed for large-scale data processing. Apache Spark supports distributed cluster computing framework and provides efficient and fast in-memory computations for large datasets. It support multiple programming language such as Java, Python, R, and Scala. Apache Spark components are Spark Core which is the execution engine for spark platform, Spark SQL, Spark Streaming, MLlib (Machine Learning Library), and GraphX.
 
 Resilient Distributed Datasets (RDD) is the main data structure in Apache Spark. Resilient means Apache Spark has the ability to withstand failures. Distributed means dataset is spanning across multiple machines. Dataset is a a collection of partitioned data.
+
+There are to types of RDD operations, first, RDD transformation operations which help to modify RDD contents and create a new RDDs from RDD. Example of transformation operations are Map(), flter(), and FlatMap(). Second, RDD actions operations which help to perform some computation on the RDDs. Example of action operations are collect(), count(), and take(int nummber).
+
+In the ICP, we used Apache Spark to write word count program using Scala programming language. The Word Count programm has at least two Spark Transformations and two Spark Actions. Also, we write a program that takes any input and performs secondary sorting on the data. More information about each problem will be provided in section three.
+  
 ## ii. Objectives
 
-M1ICP7 objectives are as follows:
+M2ICP1 objectives are as follows:
 
-1. To install Apache Cassandra.
-2. To use cqlsh to create a new keyspace.
-3. To use cqlsh to create tables.
-4. To use cqlsh to load data into our space and perform queries.
+1. To install Apache Spark.
+2. To use IntelliJ IDE to write Scala programs to solve use cases in the lesson plan.
+3. To to understand transformation and actions operations in Apache Spark 
+
 
 ## iii. Approaches/Methods:
 
