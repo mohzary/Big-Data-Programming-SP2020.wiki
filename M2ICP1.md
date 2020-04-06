@@ -95,9 +95,22 @@ Also, I used the following Actions:
 
      ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/output1.png)
 
-- My Code in the intelliJ IDE:
+-My Code in the intelliJ IDE:
 
   ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/code3inIntelliJIDE.png)
+
+
+- Task 1 Source Code:
+
+  https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP1/source/task1
+
+- Task 1 Documentation:
+
+  https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP1/documentation/task1
+
+- Task 1 Dataset:
+
+  https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/source/task1/input/dataset.txt
 
 
 ## iv. Conclusion
