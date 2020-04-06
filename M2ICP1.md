@@ -113,9 +113,57 @@ Also, I used the following Actions:
   https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/source/task1/input/dataset.txt
 
 ***
-Task 2:(SSecondary Sorting in Map Reduce):
+
+### Task 2:(SSecondary Sorting in Map Reduce):
+
+To write a spark programm that takes an input data and perform Secondary Sorting in Map Reduce.
+
+For task 2 I write spark program using Scala to perform Secondary Sorting. First, I used dataset contains a person’s lastname and firstname. The main goal of this task is to return a records sorted on person’s last name first and then the first name. Also, each output file must contain records with the same last name.
+
+- Dataset file:
+
+  ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task2/Screen%20Shot%202020-04-05%20at%209.36.26%20PM.png)
 
 
-## iv. Conclusion
+We know that MapReduce method sort data based on keys not on values. So, to perform secondary sorting we need to create a composite key. We create a new pair RDD from the existing RDD we used map() and split() methods to split data using ",". Then, we map output of split method into key value pairs. After that, we define the number of partitions we want in the reducing function into 2. Next, we group pairs RDD by key and then sort them using value. Finally, we save the output into text files in the output folder.
+
+-   Code in the intelliJ IDE:
+    
+    ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task2/Screen%20Shot%202020-04-05%20at%209.33.46%20PM.png)
+
+
+-  output:
+
+   ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task2/Screen%20Shot%202020-04-05%20at%209.33.58%20PM.png)
+
+
+   ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task2/Screen%20Shot%202020-04-05%20at%209.34.11%20PM.png)
+
+   ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task2/Screen%20Shot%202020-04-05%20at%209.34.28%20PM.png)
+
+
+- Task 2 Source Code:
+
+   https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP1/source/task2/SecondarySorting
+
+- Task 2 Documentation:
+
+  https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP1/documentation/task2
+
+- Task 2 Dataset:
+
+  https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/source/task2/SecondarySorting/input/dataset.txt
+
+
+***
+
 
 ## References:
+
+[1]. Apache Spark: https://spark.apache.org/
+
+[2]. Dataset 1: How to Protect Yourself & Others from Covid-19: https://www.cdc.gov/coronavirus/2019-ncov/prevent-getting-sick/prevention.html 
+
+[3]. Secondary Sorting: https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
+
+[4]. Dataset 2: https://github.com/stdatalabs/secondarysort/blob/master/dataset/Names.csv
