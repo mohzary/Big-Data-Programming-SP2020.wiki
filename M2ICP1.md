@@ -46,9 +46,36 @@ For task 1 I write spark program using Scala to perform word count on text data.
 
 After that, I write a program to perform word count. I created spark context which is considered as an entry point to spark and it help connecting to spark cluster. After that, I used textFile() method to load data into spark and create distributed collection of data.
 
-- My word count code:
+-My word count code:
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/code.png)
+
+In my code I used the following Spark Transformations:
+
+1. FlatMap() Transformation operation within split() methods to split the dataset and return a list of words.
+
+-  FlatMap() method code:
+   
+   ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/flatMap_transformation.png)
+
+
+2.  map() transformation operation to create a tuple of key value pairs, where key is the word and the value is number 1. By that we perform the map part on the data.
+
+-   Map() method code:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/map_Transformation.png)
+
+3.  I also used reduceBykey() transformation operation to combine values with the same key, by that we perform reduce on the data. Also, I used another transformation methods called sortByKey() to return sorted RDD based on key with large amount of counts.
+
+-   reduceBykey() method code:
+
+    ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/reduceByKey_Transformation.png)
+
+-   sortBykey() method code:
+
+    ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/sortByKeyandSaveAsTextFile.png)
+
+
 
 ## iv. Conclusion
 
