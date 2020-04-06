@@ -62,8 +62,8 @@ In my code I used the following Spark Transformations:
 2.  map() transformation operation to create a tuple of key value pairs, where key is the word and the value is number 1. By that we perform the map part on the data.
 
 -   Map() method code:
-
-   ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/map_Transformation.png)
+   
+    ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/map_Transformation.png)
 
 3.  I also used reduceBykey() transformation operation to combine values with the same key, by that we perform reduce on the data. Also, I used another transformation methods called sortByKey() to return sorted RDD based on key with large amount of counts.
 
