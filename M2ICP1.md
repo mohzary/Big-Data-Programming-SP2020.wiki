@@ -75,6 +75,29 @@ In my code I used the following Spark Transformations:
 
     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/sortByKeyandSaveAsTextFile.png)
 
+Also, I used the following Actions:
+
+1.   Count() method to return the total number of words in the text file.
+
+-   count() method code:
+
+    ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/count_Action.png)
+
+    ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/NumberofWrods.png)
+
+2.   SaveAsTextFile() method to save RDD into text file inside a output directory with each partitions as separate file.
+
+-    Code and output of saveAsTextFile() method:
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/sortByKeyandSaveAsTextFile.png)
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/output2.png)
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/output1.png)
+
+- My Code in the intelliJ IDE:
+
+  ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP1/documentation/task1/code3inIntelliJIDE.png)
 
 
 ## iv. Conclusion
