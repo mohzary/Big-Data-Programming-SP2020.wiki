@@ -37,14 +37,32 @@ M2ICP2 objectives are as follows:
 
 ### Task 1:(Merge-Sort Algorithm):
 
-To create a MapReduce program to perform Merge-Sort Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbor vertices for each vertex. Map stores data in the form of key and value pairs where every key is unique.
+To create a MapReduce program to perform Merge-Sort Algorithm in Spark. The program accepts a list of numbers and return a list of sorted number. Merge Sort algorithm divides input list in two halves, calls itself for the two halves and then merges the two sorted halves. Then, the merge() method used to merge two halves. 
 
- 
+So, I write a program that, first, finds the middle point to divide the list of number into two halves. Next, it perform Merge-Sort Algorithm for first half. Then, again perform Merge-Sort Algorithm for second half. Finally, it merges the two halves that already sorted. It is divide and conquer approach.
+
+-Merge-Sort Code:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/Merge-sort-code.png)
+
+
+- Code running in the intelliJ IDE:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/code-intellij-ide.png)
+
+- Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/output1.png)
+
+
+Task 1 Source Code: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2/source/Task1/MergeSort
+
+Task 1 Documentation: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2/Documentation/task1
 
 
 ***
 
-### Task 1:(Depth First Search):
+### Task 2:(Depth First Search):
 To write a program to perform Depth First Search (DFS) Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbor vertices for each vertex. Map stores data in the form of key and value pairs where every key is unique.
 
 DFS helps determine whether two vertices have edge between them, it traverses the graph by looking at all children of the starting vertex. It discovers all vertices until it reaches the end.
