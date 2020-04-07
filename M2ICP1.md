@@ -4,6 +4,8 @@ Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/mas
 
 Task 1 Video Link: https://youtu.be/u1-RQ1vCMHo
 
+Task 2 Video Link: https://youtu.be/fmeO2lNB-R0
+
 
 | Student Name | Class ID | Lab ID | Email |
 | :------: | :------: | :------: | :------: |
