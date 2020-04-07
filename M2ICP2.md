@@ -1,1 +1,47 @@
-Hello
+**M2ICP1: Apache Spark - Transformation and Actions**
+
+Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2
+
+Task 1 Video Link: 
+
+Task 2 Video Link:
+
+| Student Name | Class ID | Lab ID | Email |
+| :------: | :------: | :------: | :------: |
+| Muhammed Mohzary | 13 |  5 | mmohzary@mail.umkc.edu |
+
+![](https://spark.apache.org/images/spark-logo-trademark.png)
+
+
+## i. Introduction
+
+In this wiki, I explain what I have done in M2ICP1. In this class, we learned about Apache Spark. Apache Spark is an open-source analytics engine built on top of Hadoop MapReduce and designed for large-scale data processing. Apache Spark supports distributed cluster computing framework and provides efficient and fast in-memory computations for large datasets. It support multiple programming language such as Java, Python, R, and Scala. Apache Spark components are Spark Core which is the execution engine for spark platform, Spark SQL, Spark Streaming, MLlib (Machine Learning Library), and GraphX.
+
+Resilient Distributed Datasets (RDD) is the main data structure in Apache Spark. Resilient means Apache Spark has the ability to withstand failures. Distributed means dataset is spanning across multiple machines. Dataset is a a collection of partitioned data.
+
+There are to types of RDD operations, first, RDD transformation operations which help to modify RDD contents and create a new RDDs from RDD. Example of transformation operations are Map(), flter(), and FlatMap(). Second, RDD actions operations which help to perform some computation on the RDDs. Example of action operations are collect(), count(), and take(int nummber).
+
+In the ICP, we used Apache Spark to write a MapReduce program to perform Merge-Sort Algorithm in Spark using Scala. Also, we write a program that takes graph information like vertices and edges and performs Depth First Search graph traversal algorithm. 
+  
+## ii. Objectives
+
+M2ICP1 objectives are as follows:
+
+1. To install Apache Spark.
+2. To use IntelliJ IDE to write Scala programs to solve use cases in the lesson plan.
+3. To to understand transformation and actions operations in Apache Spark 
+
+
+## iii. Approaches/Methods:
+
+
+### Task 1:(Merge-Sort Algorithm):
+
+***
+
+### Task 1:(Depth First Search):
+
+
+***
+
+## References:
