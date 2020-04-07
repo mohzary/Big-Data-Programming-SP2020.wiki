@@ -37,6 +37,8 @@ M2ICP2 objectives are as follows:
 
 ### Task 1:(Merge-Sort Algorithm):
 
+To create a MapReduce program to perform Merge-Sort Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbors vertices for each vertex.
+
 ***
 
 ### Task 1:(Depth First Search):
