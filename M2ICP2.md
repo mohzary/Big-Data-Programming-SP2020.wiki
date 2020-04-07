@@ -68,3 +68,5 @@ Task 2 Documentation: https://github.com/mohzary/Big-Data-Programming-SP2020/tre
 ***
 
 ## References:
+
+[1]. Deep Dive Through A Graph: DFS Traversal: https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13
