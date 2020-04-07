@@ -51,6 +51,8 @@ DFS helps determine whether two vertices have edge between them, it traverses th
 
 - The graph I used as an input:
 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task2/Screen%20Shot%202020-04-05%20at%2010.35.41%20PM.png)
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task2/graph.png)
 
 
