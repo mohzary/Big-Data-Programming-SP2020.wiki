@@ -61,6 +61,10 @@ DFS helps determine whether two vertices have edge between them, it traverses th
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task2/Screen%20Shot%202020-04-05%20at%2010.29.13%20PM.png)
 
+Task 2 Source Code: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2/source/Task2/DFSTraversal
+
+Task 2 Documentation: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2/Documentation/task2
+
 ***
 
 ## References:
