@@ -37,11 +37,22 @@ M2ICP2 objectives are as follows:
 
 ### Task 1:(Merge-Sort Algorithm):
 
-To create a MapReduce program to perform Merge-Sort Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbors vertices for each vertex.
+To create a MapReduce program to perform Merge-Sort Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbor vertices for each vertex. Map stores data in the form of key and value pairs where every key is unique.
+
+ 
+
 
 ***
 
 ### Task 1:(Depth First Search):
+To write a program to perform Depth First Search (DFS) Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbor vertices for each vertex. Map stores data in the form of key and value pairs where every key is unique.
+
+DFS helps determine whether two vertices have edge between them, it traverses the graph by looking at all children of the starting vertex. It discovers all vertices until it reaches the end.
+
+- The graph I used as an input:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task2/graph.png)
+
 
 
 ***
