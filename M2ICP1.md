@@ -2,7 +2,7 @@
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP1
 
-Video Link: 
+Task 1 Video Link: https://youtu.be/u1-RQ1vCMHo
 
 
 | Student Name | Class ID | Lab ID | Email |
