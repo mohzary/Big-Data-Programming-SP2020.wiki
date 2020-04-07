@@ -1,4 +1,4 @@
-**M2ICP1: Apache Spark - Transformation and Actions**
+**M2ICP2: Apache Spark - Transformation and Actions**
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2
 
@@ -15,7 +15,7 @@ Task 2 Video Link:
 
 ## i. Introduction
 
-In this wiki, I explain what I have done in M2ICP1. In this class, we learned about Apache Spark. Apache Spark is an open-source analytics engine built on top of Hadoop MapReduce and designed for large-scale data processing. Apache Spark supports distributed cluster computing framework and provides efficient and fast in-memory computations for large datasets. It support multiple programming language such as Java, Python, R, and Scala. Apache Spark components are Spark Core which is the execution engine for spark platform, Spark SQL, Spark Streaming, MLlib (Machine Learning Library), and GraphX.
+In this wiki, I explain what I have done in M2ICP2. In this class, we learned about Apache Spark. Apache Spark is an open-source analytics engine built on top of Hadoop MapReduce and designed for large-scale data processing. Apache Spark supports distributed cluster computing framework and provides efficient and fast in-memory computations for large datasets. It support multiple programming language such as Java, Python, R, and Scala. Apache Spark components are Spark Core which is the execution engine for spark platform, Spark SQL, Spark Streaming, MLlib (Machine Learning Library), and GraphX.
 
 Resilient Distributed Datasets (RDD) is the main data structure in Apache Spark. Resilient means Apache Spark has the ability to withstand failures. Distributed means dataset is spanning across multiple machines. Dataset is a a collection of partitioned data.
 
@@ -25,7 +25,7 @@ In the ICP, we used Apache Spark to write a MapReduce program to perform Merge-S
   
 ## ii. Objectives
 
-M2ICP1 objectives are as follows:
+M2ICP2 objectives are as follows:
 
 1. To install Apache Spark.
 2. To use IntelliJ IDE to write Scala programs to solve use cases in the lesson plan.
