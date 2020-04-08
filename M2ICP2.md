@@ -87,4 +87,8 @@ Task 2 Documentation: https://github.com/mohzary/Big-Data-Programming-SP2020/tre
 
 ## References:
 
-[1]. Deep Dive Through A Graph: DFS Traversal: https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13
+[1]. Apache Spark: https://spark.apache.org/
+
+[2]. Deep Dive Through A Graph: DFS Traversal: https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13
+
+[3]. Merge Sort: https://www.geeksforgeeks.org/merge-sort/
