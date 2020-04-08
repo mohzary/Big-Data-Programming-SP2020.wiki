@@ -43,6 +43,38 @@ So, I write a program that, first, finds the middle point to divide the list of 
 
 -Merge-Sort Code:
 
+
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/Merge-sort-code.png)
+
+
+- Code running in the intelliJ IDE:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/code-intellij-ide.png)
+
+- Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/output1.png)
+
+
+Task 1 Source Code: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2/source/Task1/MergeSort
+
+Task 1 Documentation: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2/Documentation/task1
+
+
+***
+
+### Task 2:(Depth First Search):
+To write a program to perform Depth First Search (DFS) Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbor vertices for each vertex. Map stores data in the form of key and value pairs where every key is unique.
+
+DFS helps determine whether two vertices have edge between them, it traverses the graph by looking at all children of the starting vertex. It discovers all vertices until it reaches the end.
+
+- The graph I used as an input:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task2/graph.png)
+
+- DFS code:
+
 ```Scala
 
 
@@ -83,36 +115,6 @@ object DFSTraversal{
 }
 
 ```
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/Merge-sort-code.png)
-
-
-- Code running in the intelliJ IDE:
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/code-intellij-ide.png)
-
-- Output:
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task1/output1.png)
-
-
-Task 1 Source Code: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2/source/Task1/MergeSort
-
-Task 1 Documentation: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP2/Documentation/task1
-
-
-***
-
-### Task 2:(Depth First Search):
-To write a program to perform Depth First Search (DFS) Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbor vertices for each vertex. Map stores data in the form of key and value pairs where every key is unique.
-
-DFS helps determine whether two vertices have edge between them, it traverses the graph by looking at all children of the starting vertex. It discovers all vertices until it reaches the end.
-
-- The graph I used as an input:
-
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task2/graph.png)
-
-- DFS code:
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task2/code.png)
 
