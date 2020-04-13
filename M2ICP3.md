@@ -15,7 +15,27 @@ Task 2 Video Link:
 
 ## i. Introduction
 
-In this wiki, I explain what I have done in M2ICP3. In this class, we learned about Apache Spark SQL and Apache Spark DataFrames. Apache Spark SQL library is used to handle structured data. Apache Spark DataFrames is an immutable distributed collection of data with named columns. Apache Spark DataFrames is designed for processing both structured and semi-structured data.   
+In this wiki, I explain what I have done in M2ICP3. In this class, we learned about Apache Spark SQL and Apache Spark DataFrames. Apache Spark SQL library is used to handle structured data. Apache Spark DataFrames is an immutable distributed collection of data with named columns. Apache Spark DataFrames is designed for processing both structured and semi-structured data. 
+
+Spark Session is the entry point for data frames API, it is used to create data frames, register data frames, and execute SQL queries on data frames.
+
+To create a new data frame we can do that using existing RDD or import data from various data sources such as CSV, TXT, and JSON files using read method. Also, we can infer schema automatically during the importing process to get information about column names, type of data. These would help data frames API controls data and optimizes queries execution.
+
+In the ICP, we used Apache Spark SQL and Data Frames APIs to write a Scala program that performs the following operations:
+
+-  Import the dataset and create data frames
+
+-  Save data Frame to file
+
+-  Check for Duplicate records in the dataset
+
+-  Apply Union operation on the dataset and order the output using orderBy() operation
+
+-  Use groupBy Query to group output based on specific columns
+
+-  Apply the basic SQL queries on the data frames
+
+-  Fetch a specific number of rows using SQL query 
 
 ## ii. Objectives
 
