@@ -15,13 +15,13 @@ Task 2 Video Link:
 
 ## i. Introduction
 
-In this wiki, I explain what I have done in M2ICP2. In this class, we learned about Apache Spark. Apache Spark is an open-source analytics engine built on top of Hadoop MapReduce and designed for large-scale data processing. Apache Spark supports distributed cluster computing framework and provides efficient and fast in-memory computations for large datasets. It support multiple programming language such as Java, Python, R, and Scala. Apache Spark components are Spark Core which is the execution engine for spark platform, Spark SQL, Spark Streaming, MLlib (Machine Learning Library), and GraphX.
+In this wiki, I explain what I have done in M2ICP2. In this class, we learned about Apache Spark. Apache Spark is an open-source analytics engine built on top of Hadoop MapReduce and designed for large-scale data processing. Apache Spark supports a distributed cluster computing framework and provides an efficient and fast in-memory computations for large datasets. It supports multiple programming languages such as Java, Python, R, and Scala. Apache Spark components are Spark Core which is the execution engine for spark platform, Spark SQL, Spark Streaming, MLlib (Machine Learning Library), and GraphX.
 
-Resilient Distributed Datasets (RDD) is the main data structure in Apache Spark. Resilient means Apache Spark has the ability to withstand failures. Distributed means dataset is spanning across multiple machines. Dataset is a a collection of partitioned data.
+Resilient Distributed Datasets (RDD) is the main data structure in Apache Spark. Resilient means Apache Spark has the ability to withstand failures. Distributed means dataset is spanning across multiple machines. Dataset is a collection of partitioned data.
 
-There are to types of RDD operations, first, RDD transformation operations which help to modify RDD contents and create a new RDDs from RDD. Example of transformation operations are Map(), flter(), and FlatMap(). Second, RDD actions operations which help to perform some computation on the RDDs. Example of action operations are collect(), count(), and take(int nummber).
+There are to types of RDD operations, first, RDD transformation operations which help to modify RDD contents and create a new RDDs from RDD. Example of transformation operations are Map(), filter(), and FlatMap(). Second, RDD action operations which help to perform some computation on the RDDs. Example of action operations are collect(), count(), and take(int number).
 
-In the ICP, we used Apache Spark to write a MapReduce program to perform Merge-Sort Algorithm in Spark using Scala. Also, we write a program that takes graph information like vertices and edges and performs Depth First Search graph traversal algorithm. 
+In the ICP, we used Apache Spark to write a MapReduce program to perform Merge-Sort Algorithm in Spark using Scala. Also, we write a program that takes graph information like vertices and edges and performs the Depth First Search graph traversal algorithm. 
   
 ## ii. Objectives
 
@@ -29,7 +29,7 @@ M2ICP2 objectives are as follows:
 
 1. To install Apache Spark.
 2. To use IntelliJ IDE to write Scala programs to solve use cases in the lesson plan.
-3. To to understand transformation and actions operations in Apache Spark 
+3. To understand transformation and actions operations in Apache Spark 
 
 
 ## iii. Approaches/Methods:
@@ -37,9 +37,9 @@ M2ICP2 objectives are as follows:
 
 ### Task 1:(Merge-Sort Algorithm):
 
-To create a MapReduce program to perform Merge-Sort Algorithm in Spark. The program accepts a list of numbers and return a list of sorted number. Merge Sort algorithm divides input list in two halves, calls itself for the two halves and then merges the two sorted halves. Then, the merge() method used to merge two halves. 
+To create a MapReduce program to perform Merge-Sort Algorithm in Spark. The program accepts a list of numbers and returns a list of sorted numbers. Merge Sort algorithm divides the input list into two halves, calls itself for the two halves and then merges the two sorted halves. Then, the merge() method used to merge two halves. 
 
-So, I write a program that, first, finds the middle point to divide the list of number into two halves. Next, it perform Merge-Sort Algorithm for first half. Then, again perform Merge-Sort Algorithm for second half. Finally, it merges the two halves that already sorted. It is divide and conquer approach.
+So, I write a program that, first, finds the middle point to divide the list of numbers into two halves. Next, it performs a Merge-Sort Algorithm for the first half. Then, again perform Merge-Sort Algorithm for the second half. Finally, it merges the two halves that already sorted. It is a divide and conquer approach.
 
 -Merge-Sort Code:
 
@@ -65,11 +65,11 @@ Task 1 Documentation: https://github.com/mohzary/Big-Data-Programming-SP2020/tre
 ***
 
 ### Task 2:(Depth First Search):
-To write a program to perform Depth First Search (DFS) Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbor vertices for each vertex. Map stores data in the form of key and value pairs where every key is unique.
+To write a program to perform the Depth First Search (DFS) Algorithm in Spark. The program accepts graph information such as vertices and edges as an input, I used map data structure to store vertices and list of neighbor vertices for each vertex. Map stores data in the form of key and value pairs where every key is unique.
 
-DFS helps determine whether two vertices have edge between them, it traverses the graph by looking at all children of the starting vertex. It discovers all vertices until it reaches the end.
+DFS helps determine whether two vertices have an edge between them, it traverses the graph by looking at all children of the starting vertex. It discovers all vertices until it reaches the end.
 
-- The graph I used as an input:
+- The graph I used as input:
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP2/Documentation/task2/graph.png)
 
@@ -82,8 +82,8 @@ object DFSTraversal{
 
   def main(args: Array[String]): Unit = {
 
-    //to define variables V for nodes, and graph of type  map to store a list key value pairs where key is the node and
-    // value is list of neighbors
+    //to define variables V for nodes, and graph of type  map to store a list of key value pairs where the key is the node and
+    // value is a list of neighbors
     type V = Int
     type graph = Map[V, List[V]]
 
