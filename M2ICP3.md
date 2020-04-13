@@ -134,7 +134,6 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-     
     //Apply Union operation on the dataset and order the output by CountryName alphabetically.
 
     //First, I split survey_df, I used randomSplit() method
@@ -175,7 +174,6 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-
       //Use groupBy Query based on treatment.
 
     //First, I create a new view from dataframe, to execute SQL queries
