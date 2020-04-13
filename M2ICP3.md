@@ -232,35 +232,35 @@ M2ICP3 objectives are as follows:
      
 ***
 
-1.Import the dataset and create data frames
-
+2. To write a query to fetch 13th Row in the dataset
 -    Code:
     
      ```Scala
 
-     //To import the dataset and create data frames directly on import
-     //I used read method to import and create dataFrame from survey.csv file
-     val survey_DF = spark.read
-      .format("org.apache.spark.csv")
-      .option("header", true) // to automatically columns name from the dataset file
-      .option("inferSchema", true) //  to automatically recognize the type of the variable
-      .csv("input/survey.csv")
-
-     //To show dataFrame schema and the first 5 rows:
-     println("Survey DataFrame Schema:")
-     survey_DF.printSchema()
-     println("The first 5 rows in the survey dataFrame:")
-     survey_DF.show(5)
+//Write a query to fetch 13th Row in the dataset. 
+    val query4_DF = spark.sql("SELECT * FROM survey LIMIT 13")
+    println("To return 13th Rows from the dataset")
+    query4_DF.show()
+    //I save output into new file
+    query4_DF.write.format("com.databricks.spark.csv").save("output/queries/query4.csv")
 
      ```
 -    Screenshot of the code in the IntelliJ IDE:
 
-     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/code-1.png)
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/part2-2-code.png)
 
 -    Output:
 
-     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/creating-dataframe-output1.png)
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/part2-2-output1.png)
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/par2-2-output2.png)
 
 ***
 
 ## References:
+
+[1].
+
+[2].
+
+[3].
