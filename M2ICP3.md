@@ -221,6 +221,7 @@ M2ICP3 objectives are as follows:
     //I save output into new file
 
     query3_DF.write.format("com.databricks.spark.csv").save("output/queries/query3.csv")
+
      ```
 
 -    Screenshot of the code in the IntelliJ IDE:
