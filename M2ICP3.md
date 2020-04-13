@@ -172,7 +172,7 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-      //Use groupBy Query based on treatment.
+     //Use groupBy Query based on treatment
     //First, I create a new view from dataframe, to execute SQL queries
     survey_DF.createOrReplaceTempView("survey")
     val query1_DF = spark.sql("SELECT treatment, COUNT(treatment) AS numberOfResponses from survey GROUP BY treatment")
