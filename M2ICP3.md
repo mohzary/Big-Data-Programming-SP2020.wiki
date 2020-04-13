@@ -195,4 +195,72 @@ M2ICP3 objectives are as follows:
 
 **Part(2):**
 
+1. To apply the basic queries related to Joins and aggregate functions(at least 2)
+
+-    Code:
+    
+     ```Scala
+    val query2_DF = spark.sql("SELECT Country, MAX(Age) AS maxAge FROM survey GROUP BY Country ORDER BY maxAge DESC")
+    println("Maximum age of participants per country")
+    query2_DF.show()
+    //I save output into new file
+    query2_DF.write.format("com.databricks.spark.csv").save("output/queries/query2.csv")
+
+    val query3_DF = spark.sql("SELECT state, Age, COUNT(Age) as numberOfCasesPerAge FROM survey WHERE " +
+      "(Gender=='Female' OR Gender=='F' OR Gender=='female' OR Gender=='f') AND (seek_help=='Yes') " +
+      "GROUP BY state, Age ORDER BY numberOfCasesPerAge DESC")
+
+    println("Number of cases seeking for help per Age and State")
+    query3_DF.show()
+    //I save output into new file
+    query3_DF.write.format("com.databricks.spark.csv").save("output/queries/query3.csv")
+
+
+     ```
+-    Screenshot of the code in the IntelliJ IDE:
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/part-2-1-code.png)
+
+-    Output:
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/part2-1-output1.png)
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/part2-1-output2.png)
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/part2-1-output3.png)
+ 
+     
+***
+
+1.Import the dataset and create data frames
+
+-    Code:
+    
+     ```Scala
+
+     //To import the dataset and create data frames directly on import
+     //I used read method to import and create dataFrame from survey.csv file
+     val survey_DF = spark.read
+      .format("org.apache.spark.csv")
+      .option("header", true) // to automatically columns name from the dataset file
+      .option("inferSchema", true) //  to automatically recognize the type of the variable
+      .csv("input/survey.csv")
+
+     //To show dataFrame schema and the first 5 rows:
+     println("Survey DataFrame Schema:")
+     survey_DF.printSchema()
+     println("The first 5 rows in the survey dataFrame:")
+     survey_DF.show(5)
+
+     ```
+-    Screenshot of the code in the IntelliJ IDE:
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/code-1.png)
+
+-    Output:
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/creating-dataframe-output1.png)
+
+***
+
 ## References:
