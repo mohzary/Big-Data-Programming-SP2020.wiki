@@ -55,6 +55,7 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
+
      //To import the dataset and create data frames directly on import
      //I used read method to import and create dataFrame from survey.csv file
      val survey_DF = spark.read
@@ -68,6 +69,7 @@ M2ICP3 objectives are as follows:
      survey_DF.printSchema()
      println("The first 5 rows in the survey dataFrame:")
      survey_DF.show(5)
+
      ```
 -    Screenshot of the code in the IntelliJ IDE:
 
@@ -84,10 +86,13 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-     //====================================Part(1)(2)==========================================================
+
+
      //Save dataFrame to file
      survey_DF.write.format("com.databricks.spark.csv").save("output/survey_DF/survey_DF.csv")
+     
      ```
+
 -    Screenshot of the code in the IntelliJ IDE:
 
      ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/part1-2-code.png)
@@ -105,16 +110,18 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-     //====================================Part(1)(3)==========================================================
-
-    //Check for Duplicate records in the dataset, I used dropDuplicates() to remove duplicate records:
-     val survey_DF_noDup = survey_DF.select("Timestamp", "Age", "Gender", "Country", "state").dropDuplicates()
+       //Check for Duplicate records in the dataset, I used dropDuplicates() to remove duplicate 
+     records:
+     val survey_DF_noDup = survey_DF.select("Timestamp", "Age", "Gender", "Country", 
+     "state").dropDuplicates()
      println("Number of rows before removing duplicates")
-     //To show number of records before and after removing duplicate records, I used count() action method to 
+     //To show number of records before and after removing duplicate records, I used count() 
+     action method to 
      return number of records
      println(survey_DF.count())
      println("Number of rows after removing duplicates")
      println(survey_DF_noDup.count())
+
      ```
 
 -    Output:
@@ -127,7 +134,7 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-     //====================================Part(1)(4)==========================================================
+     
     //Apply Union operation on the dataset and order the output by CountryName alphabetically.
 
     //First, I split survey_df, I used randomSplit() method
@@ -146,6 +153,7 @@ M2ICP3 objectives are as follows:
     //Finally, I save output into new file
     survey_DF_Union_OrderBy.write.format("com.databricks.spark.csv").save("output/Union-orderBy- 
      Country/union.csv")
+
      ```
 
 -    Output:
@@ -167,6 +175,7 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
+
       //Use groupBy Query based on treatment.
 
     //First, I create a new view from dataframe, to execute SQL queries
