@@ -52,24 +52,32 @@ M2ICP3 objectives are as follows:
 
 1. Import the dataset and create data frames
 
--   Code:
+-    Code:
     
-    ```Scala
+     ```Scala
      //To import the dataset and create data frames directly on import
-    //I used read method to import and create dataFrame from survey.csv file
-    val survey_DF = spark.read
+     //I used read method to import and create dataFrame from survey.csv file
+     val survey_DF = spark.read
       .format("org.apache.spark.csv")
       .option("header", true) // to automatically columns name from the dataset file
       .option("inferSchema", true) //  to automatically recognize the type of the variable
       .csv("input/survey.csv")
 
-    //To show dataFrame schema and the first 5 rows:
-    println("Survey DataFrame Schema:")
-    survey_DF.printSchema()
-    println("The first 5 rows in the survey dataFrame:")
-    survey_DF.show(5)
-    ```
+     //To show dataFrame schema and the first 5 rows:
+     println("Survey DataFrame Schema:")
+     survey_DF.printSchema()
+     println("The first 5 rows in the survey dataFrame:")
+     survey_DF.show(5)
+     ```
+-    Screenshot of the code in the IntelliJ IDE:
 
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/code-1.png)
+
+-    Output:
+
+     ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/creating-dataframe-output1.png)
+
+***
 
 
 
