@@ -200,10 +200,15 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-    val query2_DF = spark.sql("SELECT Country, MAX(Age) AS maxAge FROM survey GROUP BY Country ORDER BY maxAge DESC")
+
+      val query2_DF = spark.sql("SELECT Country, MAX(Age) AS maxAge FROM survey GROUP BY Country ORDER BY maxAge DESC")
+
     println("Maximum age of participants per country")
+
     query2_DF.show()
+
     //I save output into new file
+
     query2_DF.write.format("com.databricks.spark.csv").save("output/queries/query2.csv")
 
     val query3_DF = spark.sql("SELECT state, Age, COUNT(Age) as numberOfCasesPerAge FROM survey WHERE " +
@@ -212,11 +217,12 @@ M2ICP3 objectives are as follows:
 
     println("Number of cases seeking for help per Age and State")
     query3_DF.show()
+
     //I save output into new file
+
     query3_DF.write.format("com.databricks.spark.csv").save("output/queries/query3.csv")
-
-
      ```
+
 -    Screenshot of the code in the IntelliJ IDE:
 
      ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP3/Documentation/part-2-1-code.png)
@@ -236,13 +242,12 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-
-//Write a query to fetch 13th Row in the dataset. 
-    val query4_DF = spark.sql("SELECT * FROM survey LIMIT 13")
-    println("To return 13th Rows from the dataset")
-    query4_DF.show()
-    //I save output into new file
-    query4_DF.write.format("com.databricks.spark.csv").save("output/queries/query4.csv")
+     //Write a query to fetch 13th Row in the dataset. 
+     val query4_DF = spark.sql("SELECT * FROM survey LIMIT 13")
+     println("To return 13th Rows from the dataset")
+     query4_DF.show()
+     //I save output into new file
+     query4_DF.write.format("com.databricks.spark.csv").save("output/queries/query4.csv")
 
      ```
 -    Screenshot of the code in the IntelliJ IDE:
