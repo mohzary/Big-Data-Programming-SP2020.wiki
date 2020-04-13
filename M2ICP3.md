@@ -265,8 +265,8 @@ M2ICP3 objectives are as follows:
 
 ## References:
 
-[1].
+[1]. Spark SQl & DataFrame: https://spark.apache.org/sql/
 
-[2].
+[2]. Apache Spark SQL Data Frame Tutorial: https://data-flair.training/blogs/apache-spark-sql-dataframe-tutorial/
 
-[3].
+[3]. To load data from CSV file in Spark SQL: https://www.youtube.com/watch?v=W5uSo29ZhrE
