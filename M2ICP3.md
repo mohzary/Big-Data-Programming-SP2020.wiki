@@ -110,8 +110,7 @@ M2ICP3 objectives are as follows:
 -    Code:
     
      ```Scala
-       //Check for Duplicate records in the dataset, I used dropDuplicates() to remove duplicate 
-     records:
+       //Check for Duplicate records in the dataset, I used dropDuplicates() to remove duplicate records:
      val survey_DF_noDup = survey_DF.select("Timestamp", "Age", "Gender", "Country", 
      "state").dropDuplicates()
      println("Number of rows before removing duplicates")
@@ -135,7 +134,6 @@ M2ICP3 objectives are as follows:
     
      ```Scala
     //Apply Union operation on the dataset and order the output by CountryName alphabetically.
-
     //First, I split survey_df, I used randomSplit() method
     val survey_DF_Split = survey_DF.randomSplit(Array(1,1))
     val survey_DF_Split1 =  survey_DF_Split(0)
@@ -175,7 +173,6 @@ M2ICP3 objectives are as follows:
     
      ```Scala
       //Use groupBy Query based on treatment.
-
     //First, I create a new view from dataframe, to execute SQL queries
     survey_DF.createOrReplaceTempView("survey")
     val query1_DF = spark.sql("SELECT treatment, COUNT(treatment) AS numberOfResponses from survey GROUP BY treatment")
