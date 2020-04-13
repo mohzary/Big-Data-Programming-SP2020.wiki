@@ -15,6 +15,8 @@ Task 2 Video Link:
 
 ## i. Introduction
 
+In this wiki, I explain what I have done in M2ICP3. In this class, we learned about Apache Spark SQL and Apache Spark DataFrames. Apache Spark SQL library is used to handle structured data. Apache Spark DataFrames is an immutable distributed collection of data with named columns. Apache Spark DataFrames is designed for processing both structured and semi-structured data.   
+
 ## ii. Objectives
 
 M2ICP3 objectives are as follows:
