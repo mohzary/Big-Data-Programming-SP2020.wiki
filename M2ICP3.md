@@ -2,9 +2,8 @@
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP3
 
-Task 1 Video Link: 
+Video Link: https://youtu.be/ZRgLynThCww
 
-Task 2 Video Link:
 
 | Student Name | Class ID | Lab ID | Email |
 | :------: | :------: | :------: | :------: |
