@@ -36,9 +36,10 @@ In the ICP, we used Apache Spark to write three Python programs that perform the
 M2ICP3 objectives are as follows:
 
 1. To install Apache Spark.
-2. To use IntelliJ IDE to write Scala programs to solve use cases in the lesson plan.
-3. To understand transformation and actions operations in Apache Spark DataFrames 
-4. To understand how to execute SQL queries on Spark DataFrames
+2. To use PyCharm IDE to write Python programs to solve use cases in the lesson plan.
+3. To understand how to create a DStream that represents streaming data 
+4. To understand transformation and actions operations in Spark Streaming 
+ 
 
 ## iii. Approaches/Methods:
 
