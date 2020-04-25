@@ -23,9 +23,9 @@ Streaming Context is the entry point (interface) to Spark streaming capabilities
 In the ICP, we used Apache Spark to write three Python programs that perform the following operations: 
 *  **Part 1**:
 
-1.   Write a Python program to create 30 files one by one in each 5 seconds interval. These files will store content dynamically from 'lorem.txt'.
+1.    Write a Python program to create 30 files one by one in each 5 seconds interval. These files will store content dynamically from 'lorem.txt'.
 
-2.   Write a Python program that creates streaming of text from logs files. This spark streaming will execute every 3 seconds and it will perform words count operation on each log file.
+2.    Write a Python program that creates streaming of text from logs files. This spark streaming will execute every 3 seconds and it will perform words count operation on each log file.
 
 *  **Part 2**:
 
