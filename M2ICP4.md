@@ -44,6 +44,40 @@ M2ICP3 objectives are as follows:
 
 **Part(1):**
 
+_**Step(1):**_  I used source code provided with the lesson plan to create 30 files one by one in each 5 seconds interval. These files will store content dynamically from 'lorem.txt'.
+
+-Source Code running in the PyCharm IDE:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part1/part1-step1-1.png) 
+
+-Code:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part1/part1-step1-2.png)
+
+-Output: (You can see we have created 30 logs files)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part1/Part1-step1-4.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part1/Part1-step1-3.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part1/part1-step1-5.png)
+
+
+I type python files.py in the terminal to execute the code. In another terminal window, I run the streaming code to perform the word count on the logs files.
+
+_**Step(2):**_ I used source code provided with the lesson plan to creates streaming of text from logs files. This spark streaming will execute every 3 seconds and it will perform words count operation on each log file.
+
+- Source code running in PyCharm IDE:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part1/Part1-step2-1.png)
+
+- Streaming cod, you can see that we used textFileStream() method to create DStream from logs files. We set the batch interval to be 3 seconds in the streaming context new instance. Then we used Spark Transformations and Actions such as map and reduceByKey to perform some operations on the DStream. Also, we used ssc.start() method to start the streaming process.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part1/Part2-step2-2.png)
+
+- Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part1/Part1-step2-3.png)
 ***
 
 **Part(2):**
