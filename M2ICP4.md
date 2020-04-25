@@ -36,7 +36,7 @@ M2ICP3 objectives are as follows:
 
 1. To install Apache Spark.
 2. To use PyCharm IDE to write Python programs to solve use cases in the lesson plan.
-3. To understand how to create a DStream that represents streaming data 
+3. To understand how to create a DStream that represents streaming data using different methods
 4. To understand transformation and actions operations in Spark Streaming 
  
 
@@ -82,11 +82,31 @@ _**Step(2):**_ I used source code provided with the lesson plan to creates strea
 
 **Part(2):**
 
+_**Step(1):**_ I Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket. After I run the program it will be listening for data coming from the server, I used localhost with port number 9999. 
+
+-Code running in PyCharm IDE: you can see that we used socketTextStream() method to create DStream that represents streaming data from a TCP source, specified as hostname localhost and port 9999. We set the batch interval to be 3 seconds in the streaming context new instance. Then we used Spark Transformations and Actions such as map and reduceByKey to perform some operations on the DStream. Also, we used ssc.start() method to start the streaming process.
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part2/Part2-1.png)
+
+- Programm is running in the terminal:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part2/Part2-2.png)
+
+_**Step(2):**_ We used NetCat, it is a networking tool to read and write data across network connections, using the TCP/IP protocol. I run NetCat using the following command:
+
+-Netcat command to send a text from lorem.txt file through the network:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part2/part2-3.png)
+
+- Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part2/part2-4.png)
+ 
 ##Referances:
 
-[1].
+[1]. Spark Streaming Programming Guide: https://spark.apache.org/docs/latest/streaming-programming-guide.html
 
-[2].
+[2]. Netcat Cheat Sheet: https://www.sans.org/security-resources/sec560/netcat_cheat_sheet_v1.pdf
 
-[3].
+[3]. PySpark: https://spark.apache.org/docs/latest/api/python/index.html
 
