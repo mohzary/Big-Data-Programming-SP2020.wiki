@@ -2,7 +2,7 @@
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP4
 
-Video Link: 
+Video Link: https://youtu.be/4X7BOSKtoR4
 
 
 | Student Name | Class ID | Lab ID | Email |
@@ -32,7 +32,7 @@ In the ICP, we used Apache Spark to write three Python programs that perform the
 
 ## ii. Objectives
 
-M2ICP3 objectives are as follows:
+M2ICP4 objectives are as follows:
 
 1. To install Apache Spark.
 2. To use PyCharm IDE to write Python programs to solve use cases in the lesson plan.
