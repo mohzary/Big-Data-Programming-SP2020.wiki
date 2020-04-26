@@ -102,7 +102,7 @@ _**Step(2):**_ We used NetCat, it is a networking tool to read and write data ac
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP4/Documentation/Part2/part2-4.png)
  
-## Referances:
+## References:
 
 [1]. Spark Streaming Programming Guide: https://spark.apache.org/docs/latest/streaming-programming-guide.html
 
