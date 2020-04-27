@@ -112,17 +112,33 @@ For (6), (7), and (8) I select columns that I want to use in both edges and vert
 For (9) and (10) we want to return Vertex in-Degree and out-Degree. So, after we created the graph we can call inDegrees to show vertex with its input degree and outDegrees to show vertex with its output degree.
 
 -Code:
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/part1-910-code.png)
 
 -Output:
 
 -inDegree:
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/inDegree.png)
 
 -outDegree:
+
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/outDegree.png)
 
-11. Apply the motif findings.
+11. To apply the motif findings in order to find some pattern inside the graph using specific expreesion.
 
+-Code:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/part-11-code.png)
+
+-Output: 
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/output%2011.png)
 
 ## References:
+
+[1]. graph-analytics-with-graphx: http://ampcamp.berkeley.edu/big-data-mini-course/graph-analytics-with-graphx.html
+
+[2]. GraphFrames user guide - Scala: https://docs.databricks.com/spark/latest/graph-analysis/graphframes/user-guide-scala.html
+
+[3]. Motif findings: https://www.waitingforcode.com/apache-spark-graphframes/motifs-finding-graphframes/read
