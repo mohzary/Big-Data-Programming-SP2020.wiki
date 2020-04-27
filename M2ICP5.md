@@ -66,7 +66,7 @@ To solve icp5 use cases I used Spark with Scala programming language. In this pa
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/part1-1-output2.pnghttps://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/part1-1-output2.png)
 
-2. To concatenate chunks into list & convert to DataFrame.
+2. To concatenate chunks into a list & convert to DataFrame.
 
 -Code:
 
@@ -94,15 +94,33 @@ For (4) and (5) I Re-name Columns after that show dataFrames:
 -Output:
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/part1-45-output.png)
 
-6. Create vertices
+For (6), (7), and (8) I select columns that I want to use in both edges and vertices data frames in order to create vertices and edges data frame that includes id, source, destination, and the relationship between two vertices (edge). After that, I generate RDD from data frames to use in the future with Graph method. However, in this use case, I used the graph frame() method to create a graph out of data frames.
 
-7. Show some vertices
+-Code:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/part1-678-code.png)
 
-8. Show some edges
+-Output:
 
-9. Vertex in-Degree
+-Vertices:
 
-10. Vertex out-Degree
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/vertices.png)
+
+-Edges: 
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/edges.png)
+
+For (9) and (10) we want to return Vertex in-Degree and out-Degree. So, after we created the graph we can call inDegrees to show vertex with its input degree and outDegrees to show vertex with its output degree.
+
+-Code:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/part1-910-code.png)
+
+-Output:
+
+-inDegree:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/inDegree.png)
+
+-outDegree:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP5/Documentation/outDegree.png)
 
 11. Apply the motif findings.
 
