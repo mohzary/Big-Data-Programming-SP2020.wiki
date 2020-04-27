@@ -14,8 +14,45 @@ Video Link:
 
 ## i. Introduction
 
+In this wiki, I explain what I have done in M2ICP5. In this class, we learned about Graph Frames and GraphX. Spark GraphX is Spark API for graphs and graphs-parallel computation. In Spark GraphX edge RDD consists of the source vertex, destination vertex, and edge attribute.
+
+In the ICP, we used Apache Spark to write three Scala programs that perform the following operations:
+
+**Part 1:**
+
+1. Import the dataset as a CSV file and create data frames directly on import then create a graph out of the data frame created.
+
+2. Concatenate chunks into list & convert to DataFrame
+
+3. Remove duplicates
+
+4. Re-name Columns
+
+5. Output DataFrame
+
+6. Create vertices
+
+7. Show some vertices
+
+8. Show some edges
+
+9. Vertex in-Degree
+
+10. Vertex out-Degree
+
+11. Apply the motif findings.
+
 ## ii. Objectives
 
+M2ICP5 objectives are as follows:
+
+1. To install Apache Spark.
+2. To use IntelliJ IDE to write Scala programs to solve use cases in the lesson plan.
+3. To understand how to create a Graph out of data frames
+4. To understand how to analyze graph data
+
 ## iii. Approaches/Methods:
+
+
 
 ## References:
