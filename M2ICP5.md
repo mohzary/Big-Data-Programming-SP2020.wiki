@@ -16,7 +16,7 @@ Video Link:
 
 In this wiki, I explain what I have done in M2ICP5. In this class, we learned about Graph Frames and GraphX. Spark GraphX is Spark API for graphs and graphs-parallel computation. In Spark GraphX edge RDD consists of the source vertex, destination vertex, and edge attribute.
 
-In the ICP, we used Apache Spark to write three Scala programs that perform the following operations:
+In the ICP, we used Apache Spark to write Scala programs that perform the following operations:
 
 **Part 1:**
 
