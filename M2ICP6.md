@@ -22,7 +22,7 @@ In the ICP, we used Apache Spark to write Scala programs that perform the follow
 1. Import the dataset as a CSV file and create data frames directly on import then create a graph out of the data frame created. 
 2. Triangle Count
 3. Find Shortest Paths w.r.t. Landmarks
-4. Apply Page Rank algorithm on the dataset.
+4. Apply the Page Rank algorithm on the dataset.
 5. Save graphs generated to a file.
 
 **Bonus:**
@@ -40,6 +40,51 @@ M2ICP6 objectives are as follows:
 5. To apply basic graph operation such as shortest path algorithm
 
 ## iii. Approaches/Methods:
+1. Import the dataset as a CSV file and create data frames directly on import then create a graph out of the data frame created. 
+
+-Code:
+
+-Output:
+
+2.Triangle Count
+
+-Code:
+
+-Output:
+
+3.Find Shortest Paths w.r.t. Landmarks
+
+-Code:
+
+-Output:
+
+4. Apply the Page Rank algorithm on the dataset.
+
+-Code:
+
+-Output:
+
+5. Save graphs generated to a file
+
+-Code:
+
+-Output:
+
+**Bonus:** 
+
+1. Apply Label Propagation Algorithm
+
+-Code:
+
+-Output:
+
+2. Apply the BFS algorithm
+
+-Code:
+
+-Output:
+
+
 
 ## References:
 
