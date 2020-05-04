@@ -1,8 +1,8 @@
 **M2ICP5: Apache Spark - Spark GraphX**
 
-Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP5
+Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP6
 
-Video Link: https://youtu.be/nG_tSKZkG-Q
+Video Link: 
 
 
 | Student Name | Class ID | Lab ID | Email |
