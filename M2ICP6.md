@@ -40,11 +40,26 @@ M2ICP6 objectives are as follows:
 5. To apply basic graph operation such as shortest path algorithm
 
 ## iii. Approaches/Methods:
+
 1. Import the dataset as a CSV file and create data frames directly on import then create a graph out of the data frame created. 
 
--Code:
+-Code: 
+
+To import data and create data frames:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task1-code1.png)
+
+To create the Graph from edges and vertices that I extracted from data frames using SQL
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task1-code2.png)
 
 -Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task1-output1.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task1-output2.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task1-output3.png)
 
 2.Triangle Count
 
