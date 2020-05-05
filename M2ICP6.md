@@ -117,18 +117,23 @@ In this task, I used BFS instead of the shortest path method because the shortes
 
 **Bonus:** 
 
-1.Apply Label Propagation Algorithm
+1. To apply the Label Propagation Algorithm, it aims to detect communities in a graph, it will return vertex id with class label of the community the vertex belongs to.
+
+2. To apply the BFS algorithm to find the shortest path between source and destination vertex.
 
 -Code:
 
--Output:
-
-2.Apply the BFS algorithm
-
--Code:
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/bonus-code.png)
 
 -Output:
 
+Result of Label Propagation Algorithm
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/Bonus-output1.png)
+
+Shortest path using the BFS algorithm
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/BFS2.png)
 
 
 ## References:
