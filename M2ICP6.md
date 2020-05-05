@@ -61,25 +61,35 @@ To create the Graph from edges and vertices that I extracted from data frames us
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task1-output3.png)
 
-2.Triangle Count
+2.Triangle Count:
+We want to compute the number of triangles passing through each vertex, it returns vertex id and the number of triangles it forms.
+
+-Code:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task2-code.png)
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task2-output.png)
+
+3. Find Shortest Paths w.r.t. Landmarks
+In this task, I used BFS instead of the shortest path method because the shortest path returns an error and it is not executed.
+
+-Code:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/Task3-code.png)
+
+-Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/Task3-output.png)
+
+4.Apply the Page Rank algorithm on the dataset.
 
 -Code:
 
 -Output:
 
-3.Find Shortest Paths w.r.t. Landmarks
-
--Code:
-
--Output:
-
-4. Apply the Page Rank algorithm on the dataset.
-
--Code:
-
--Output:
-
-5. Save graphs generated to a file
+5.Save graphs generated to a file
 
 -Code:
 
@@ -87,13 +97,13 @@ To create the Graph from edges and vertices that I extracted from data frames us
 
 **Bonus:** 
 
-1. Apply Label Propagation Algorithm
+1.Apply Label Propagation Algorithm
 
 -Code:
 
 -Output:
 
-2. Apply the BFS algorithm
+2.Apply the BFS algorithm
 
 -Code:
 
