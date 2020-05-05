@@ -83,17 +83,37 @@ In this task, I used BFS instead of the shortest path method because the shortes
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/Task3-output.png)
 
-4.Apply the Page Rank algorithm on the dataset.
+4. To apply the Page Rank algorithm on the dataset. It returns page-rank for each vertex and weight for each edge.
 
 -Code:
 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task4-code.png)
+
 -Output:
 
-5.Save graphs generated to a file
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task4-output1.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task4-output2.png)
+
+5. To save graphs generated to a file
 
 -Code:
 
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task5-code.png)
+
 -Output:
+
+-Vertices output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task5-output2.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task5-output4.png)
+
+-Edges output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task5-output1.png)
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP6/Documention/task5-output3.png)
 
 **Bonus:** 
 
