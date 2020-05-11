@@ -134,7 +134,55 @@ In this part, we used the Diabetes 130-US hospitals for the years 1999-2008 Data
 
 
 
-**Part 3: Regression** to use linear regression and logistic regression to predict responses based on some independent variables in the datasets.
+**Part 3: Regression** 
+
+_**1.Linear Regression**_
+
+In this part, we used the Automobile Data Set. [Dataset link](https://archive.ics.uci.edu/ml/datasets/Automobile)
+
+-Step 1: To load the dataset
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Regression/part1-loaddata.png)
+
+-Step 2: To get numeric features that we are going to use in our model
+
+-Code and Output: 
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Regression/part1-select-numericdata.png)
+
+-Step 3: To change numeric features data type into integer and remove null values.
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Regression/part1-changedatatype.png)
+
+-Step 4: To get the correlation between features and show the output
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Regression/part1-find-corr.png)
+
+-Step 5: To generate the vector assembler for numeric features
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Regression/part1-generatevector.png)
+
+-Step 5: To get the label and features vector 
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Regression/part1-gettraningdata.png)
+
+-Step 6: To train the model on the training dataset using the linear regression model and evaluate the model 
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Regression/part1-model.png)
+
+
 
 
 ## References:
