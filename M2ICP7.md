@@ -43,6 +43,8 @@ M2ICP6 objectives are as follows:
 
 _**1. Naïve Bayes**_
 
+In this part, we used the Adult Data Set to predict the income. [Dataset link](https://archive.ics.uci.edu/ml/datasets/Adult)
+
 -Step 1: To load the dataset
 
 -Code and Output:
