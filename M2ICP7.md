@@ -39,6 +39,66 @@ M2ICP6 objectives are as follows:
 
 ## iii. Approaches/Methods:
 
+**Part 1: Classification** 
+
+_**1. Naïve Bayes**_
+
+-Step 1: To load the dataset
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/1-to-import-dataset.png)
+
+-Step 2: To get numeric features that we are going to use in our model
+
+-Code and Output: 
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/2-to-get-numeric-features.png)
+
+-Step 3: to create a new column called label from the income attribute
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/3-to-create-label.png)
+
+-Step 4: To change numeric features data type into integer and generate the vector assembler for numeric features, I choose the first five columns.
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/4-to-generate-features.png)
+
+-Step 5: To get the label and features vector and split the model dataset into training and testing datasets, 80% for training and 20% for testing
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/5-to-split-dataset.png)
+
+-Step 6: To train the model on the training dataset using the Naïve Bayes model, perform testing on the test dataset, and evaluate the model and compute accuracy on the test set
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/6-NaiveBayes-model.png)
+
+_**2. Decision Tree**_
+
+-Step 7: To train the Decision Tree model, perform testing on the test dataset, and evaluate the model and compute accuracy on the test set
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/7-DecisionTree-model.png)
+
+_**3. Random Forest**_
+
+-Step 8: To train the Random Forest model, perform testing on the test dataset, and evaluate the model and compute accuracy on the test set
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/8-RandomForest-Model.pngg)
+
+
+**Part 2: Clustering** to use KMeans unsupervised algorithm to organize a collection of data into groups.
+
+**Part 3: Regression** to use linear regression and logistic regression to predict responses based on some independent variables in the datasets.
 
 
 ## References:
