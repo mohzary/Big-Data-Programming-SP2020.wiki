@@ -98,7 +98,41 @@ _**3. Random Forest**_
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/8-RandomForest-Model.png)
 
 
-**Part 2: Clustering** to use KMeans unsupervised algorithm to organize a collection of data into groups.
+**Part 2: Clustering**
+
+In this part, we used the Diabetes 130-US hospitals for the years 1999-2008 Data Set. [Dataset link](https://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008)
+
+-Step 1: To load the dataset
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Clustering/1-to-import-data-set.png)
+
+-Step 2: To get numeric features that we are going to use in our model
+
+-Code and Output: 
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Clustering/2-to-select-numeric-values.png)
+
+-Step 3: To change numeric features data type into integer and generate the vector assembler for numeric features, I choose the first five columns.
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Clustering/3-to-generate-feature-vector.png)
+
+-Step 4: To get the label and features vector and split the model dataset into training and testing datasets, 80% for training and 20% for testing
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Clustering/4-to-split-dataset.png)
+
+-Step 5: To train the model on the training dataset using the KMeans model, perform testing on the test dataset, and evaluate the model
+
+-Code and Output:
+
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Clustering/5-kmeans-model.png)
+
+
 
 **Part 3: Regression** to use linear regression and logistic regression to predict responses based on some independent variables in the datasets.
 
