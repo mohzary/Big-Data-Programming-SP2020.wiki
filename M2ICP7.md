@@ -1,4 +1,4 @@
-**M2ICP6: Apache Spark - Spark MLlib**
+**M2ICP7: Apache Spark - Spark MLlib**
 
 Repository Link: https://github.com/mohzary/Big-Data-Programming-SP2020/tree/master/M2ICP7
 
