@@ -227,6 +227,21 @@ _**2.Logistic Regression**_
 
 ![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/Regression/part2-model.png)
 
+## iv. Discussion:
+
+I use Naïve Bayes, Decision Tree, and Random Forest supervised algorithms to predict income, I have found that Decision Tree Classifier performs better than Naïve Bayes on this use case with accuracy 0.82. Also, I used the KMeans algorithm on Diabetes dataset to group patients into groups, the model squared euclidean distance is 0.36 when I define the number of clusters to be 10.
+
+For linear regression, I find out the most correlated features to the price, after that, I used linear regression to determine is a linear relationship between price and other independent variables. The model r^2 is 0.826704.
+
+For logistic regression, I used the Automobile dataset in order to predict num_of_cylinders using other features such as engine_size, curb_weight, width, length, horsepower, city_mpg, and highway_mpg. Theses are some findings after I evaluate the model: 
+
+-Accuracy: 0.7889447236180904
+-FPR: 0.7889447236180904
+-TPR: 0.7889447236180904
+-F-measure: 0.6958669753260686
+-Precision: 0.6224337769248252
+-Recall: 0.7889447236180904
+
 
 ## References:
 
