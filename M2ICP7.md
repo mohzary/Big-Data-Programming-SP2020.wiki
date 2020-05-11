@@ -235,12 +235,17 @@ For linear regression, I find out the most correlated features to the price, aft
 
 For logistic regression, I used the Automobile dataset in order to predict num_of_cylinders using other features such as engine_size, curb_weight, width, length, horsepower, city_mpg, and highway_mpg. Theses are some findings after I evaluate the model: 
 
--Accuracy: 0.7889447236180904
--FPR: 0.7889447236180904
--TPR: 0.7889447236180904
--F-measure: 0.6958669753260686
--Precision: 0.6224337769248252
--Recall: 0.7889447236180904
+-Accuracy: 0.78
+
+-FPR: 0.78
+
+-TPR: 0.78
+
+-F-measure: 0.69
+
+-Precision: 0.62
+
+-Recall: 0.78
 
 
 ## References:
