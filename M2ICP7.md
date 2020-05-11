@@ -93,7 +93,7 @@ _**3. Random Forest**_
 
 -Code and Output:
 
-![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/8-RandomForest-Model.pngg)
+![](https://github.com/mohzary/Big-Data-Programming-SP2020/blob/master/M2ICP7/Documentation/classification/8-RandomForest-Model.png)
 
 
 **Part 2: Clustering** to use KMeans unsupervised algorithm to organize a collection of data into groups.
